@@ -1,0 +1,11 @@
+{
+  "uuid": "17c4a8f6-9b25-4e03-a1d7-3e60f8b2c594",
+  "id": "t2-module",
+  "name": "T2 Module",
+  "type": "module",
+  "values": [],
+  "size": { "w": 2.42, "h": 1.47 },
+  "contacts": [{ "x": 1.25, "y": 0.21 }, { "x": 0.25, "y": 1.21 }, { "x": 2.25, "y": 1.21 }],
+  "labels": [{ "text": "T2", "x": 1.85, "y": 0.9 }, { "text": "+", "x": 0.52, "y": 1.18 }, { "text": "-", "x": 1.95, "y": 1.2 }],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 242 147\"><g transform=\"translate(-5.6,-5.6) scale(0.9615)\"><path d=\"M12 132 Q 10 112 30 102 L 68 60 Q 82 48 104 36 Q 112 8 138 8 Q 164 8 172 36 Q 194 48 208 60 L 246 102 Q 266 112 264 132 Q 260 152 238 152 L 38 152 Q 14 152 12 132 Z\" fill=\"#ff0000\" stroke=\"#000\" stroke-width=\"2.5\"/><circle cx=\"138\" cy=\"103\" r=\"46\" fill=\"#ff0000\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"110\" y=\"79\" width=\"55\" height=\"23\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"122\" cy=\"127\" r=\"4\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"151\" cy=\"127\" r=\"4\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"205\" y=\"112\" font-family=\"serif\" font-size=\"38\" fill=\"#fff\" text-anchor=\"middle\">T2</text><text x=\"63\" y=\"142\" font-family=\"sans-serif\" font-size=\"42\" fill=\"#fff\" text-anchor=\"middle\">+</text><text x=\"212\" y=\"144\" font-family=\"sans-serif\" font-size=\"42\" fill=\"#fff\" text-anchor=\"middle\">-</text></g><circle cx=\"125\" cy=\"21\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"125\" cy=\"21\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"25\" cy=\"121\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"25\" cy=\"121\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"225\" cy=\"121\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"225\" cy=\"121\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/></svg>"
+}

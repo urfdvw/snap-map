@@ -1,0 +1,4344 @@
+[
+ {
+  "id": "p1_02",
+  "page": 1,
+  "rect": [
+   704.5,
+   31.2,
+   770.1,
+   95.8
+  ],
+  "designator": "M3",
+  "name": "M3 module (lens, label unreadable)",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_02.png",
+  "snapsPt": [
+   [
+    51.5,
+    12.83
+   ],
+   [
+    14.62,
+    49.66
+   ],
+   [
+    57.37,
+    57.05
+   ]
+  ],
+  "widthPt": 65.6,
+  "heightPt": 64.6
+ },
+ {
+  "id": "p1_03",
+  "page": 1,
+  "rect": [
+   423.2,
+   49.7,
+   513.6,
+   72.4
+  ],
+  "designator": "C1",
+  "name": "capacitor 0.02uF",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_03.png",
+  "snapsPt": [
+   [
+    6.8,
+    12.13
+   ],
+   [
+    81.45,
+    12.1
+   ]
+  ],
+  "widthPt": 90.4,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p1_04",
+  "page": 1,
+  "rect": [
+   514.9,
+   48.4,
+   604.3,
+   70.8
+  ],
+  "designator": "R1",
+  "name": "resistor 100 ohm",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_04.png",
+  "snapsPt": [
+   [
+    7.12,
+    11.35
+   ],
+   [
+    81.87,
+    11.35
+   ]
+  ],
+  "widthPt": 89.4,
+  "heightPt": 22.4
+ },
+ {
+  "id": "p1_05",
+  "page": 1,
+  "rect": [
+   609.6,
+   47.9,
+   698.9,
+   98.5
+  ],
+  "designator": "U1",
+  "name": "music IC",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_05.png",
+  "snapsPt": [
+   [
+    7.08,
+    7.53
+   ],
+   [
+    45.68,
+    7.53
+   ],
+   [
+    81.85,
+    7.33
+   ],
+   [
+    6.68,
+    44.26
+   ],
+   [
+    81.85,
+    44.56
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 50.6
+ },
+ {
+  "id": "p1_06",
+  "page": 1,
+  "rect": [
+   421.2,
+   100.4,
+   511.4,
+   123.0
+  ],
+  "designator": "C7",
+  "name": "capacitor 1uF",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_06.png",
+  "snapsPt": [
+   [
+    6.75,
+    12.05
+   ],
+   [
+    81.4,
+    12.02
+   ]
+  ],
+  "widthPt": 90.2,
+  "heightPt": 22.6
+ },
+ {
+  "id": "p1_07",
+  "page": 1,
+  "rect": [
+   421.8,
+   75.4,
+   511.0,
+   98.1
+  ],
+  "designator": "C2",
+  "name": "capacitor 0.1uF",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_07.png",
+  "snapsPt": [
+   [
+    6.75,
+    12.1
+   ],
+   [
+    81.4,
+    12.07
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p1_08",
+  "page": 1,
+  "rect": [
+   514.9,
+   75.1,
+   604.3,
+   97.6
+  ],
+  "designator": "R2",
+  "name": "resistor 1k ohm",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_08.png",
+  "snapsPt": [
+   [
+    6.92,
+    12.0
+   ],
+   [
+    81.67,
+    12.0
+   ]
+  ],
+  "widthPt": 89.4,
+  "heightPt": 22.5
+ },
+ {
+  "id": "p1_09",
+  "page": 1,
+  "rect": [
+   514.9,
+   100.3,
+   604.3,
+   123.3
+  ],
+  "designator": "R3",
+  "name": "resistor 5.1k ohm",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_09.png",
+  "snapsPt": [
+   [
+    7.12,
+    11.65
+   ],
+   [
+    81.87,
+    11.65
+   ]
+  ],
+  "widthPt": 89.4,
+  "heightPt": 23.0
+ },
+ {
+  "id": "p1_10",
+  "page": 1,
+  "rect": [
+   608.4,
+   100.6,
+   697.7,
+   151.1
+  ],
+  "designator": "U2",
+  "name": "alarm IC",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_10.png",
+  "snapsPt": [
+   [
+    7.55,
+    7.22
+   ],
+   [
+    44.67,
+    7.22
+   ],
+   [
+    82.3,
+    7.02
+   ],
+   [
+    7.15,
+    43.95
+   ],
+   [
+    82.3,
+    44.25
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 50.5
+ },
+ {
+  "id": "p1_11",
+  "page": 1,
+  "rect": [
+   716.6,
+   80.1,
+   771.8,
+   170.8
+  ],
+  "designator": "Q1",
+  "name": "PNP transistor",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_11.png",
+  "snapsPt": [
+   [
+    45.27,
+    8.15
+   ],
+   [
+    8.4,
+    44.37
+   ],
+   [
+    44.97,
+    83.25
+   ]
+  ],
+  "widthPt": 55.2,
+  "heightPt": 90.7
+ },
+ {
+  "id": "p1_12",
+  "page": 1,
+  "rect": [
+   420.6,
+   124.3,
+   511.4,
+   146.9
+  ],
+  "designator": "C3",
+  "name": "capacitor 10uF polarized",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_12.png",
+  "snapsPt": [
+   [
+    6.7,
+    12.09
+   ],
+   [
+    81.32,
+    12.09
+   ]
+  ],
+  "widthPt": 90.8,
+  "heightPt": 22.6
+ },
+ {
+  "id": "p1_13",
+  "page": 1,
+  "rect": [
+   514.9,
+   124.5,
+   604.3,
+   147.1
+  ],
+  "designator": "R4",
+  "name": "resistor 10k ohm",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_13.png",
+  "snapsPt": [
+   [
+    6.92,
+    12.09
+   ],
+   [
+    81.67,
+    12.09
+   ]
+  ],
+  "widthPt": 89.4,
+  "heightPt": 22.6
+ },
+ {
+  "id": "p1_14",
+  "page": 1,
+  "rect": [
+   421.3,
+   148.4,
+   510.5,
+   171.0
+  ],
+  "designator": "C4",
+  "name": "capacitor 100uF polarized",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_14.png",
+  "snapsPt": [
+   [
+    7.0,
+    11.49
+   ],
+   [
+    81.62,
+    11.49
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.6
+ },
+ {
+  "id": "p1_15",
+  "page": 1,
+  "rect": [
+   515.3,
+   149.9,
+   604.7,
+   172.3
+  ],
+  "designator": "R5",
+  "name": "resistor 100k ohm",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_15.png",
+  "snapsPt": [
+   [
+    6.88,
+    11.94
+   ],
+   [
+    81.63,
+    11.94
+   ]
+  ],
+  "widthPt": 89.4,
+  "heightPt": 22.4
+ },
+ {
+  "id": "p1_16",
+  "page": 1,
+  "rect": [
+   610.7,
+   154.3,
+   699.7,
+   204.8
+  ],
+  "designator": "U3",
+  "name": "space war IC",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_16.png",
+  "snapsPt": [
+   [
+    6.85,
+    6.27
+   ],
+   [
+    81.95,
+    6.57
+   ],
+   [
+    6.85,
+    43.67
+   ],
+   [
+    44.52,
+    43.34
+   ],
+   [
+    81.55,
+    43.34
+   ]
+  ],
+  "widthPt": 89.0,
+  "heightPt": 50.5
+ },
+ {
+  "id": "p1_17",
+  "page": 1,
+  "rect": [
+   706.8,
+   146.1,
+   762.0,
+   236.8
+  ],
+  "designator": "Q3",
+  "name": "SCR",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_17.png",
+  "snapsPt": [
+   [
+    9.4,
+    10.32
+   ],
+   [
+    46.27,
+    49.14
+   ]
+  ],
+  "widthPt": 55.2,
+  "heightPt": 90.7
+ },
+ {
+  "id": "p1_18",
+  "page": 1,
+  "rect": [
+   424.6,
+   172.8,
+   513.8,
+   195.4
+  ],
+  "designator": "C4N",
+  "name": "capacitor 100uF (N)",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_18.png",
+  "snapsPt": [
+   [
+    7.0,
+    11.44
+   ],
+   [
+    81.65,
+    11.41
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.6
+ },
+ {
+  "id": "p1_19",
+  "page": 1,
+  "rect": [
+   517.3,
+   175.2,
+   606.6,
+   197.7
+  ],
+  "designator": "RP",
+  "name": "photoresistor",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_19.png",
+  "snapsPt": [
+   [
+    7.35,
+    11.71
+   ],
+   [
+    81.95,
+    11.71
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 22.5
+ },
+ {
+  "id": "p1_20",
+  "page": 1,
+  "rect": [
+   423.1,
+   224.7,
+   512.3,
+   247.4
+  ],
+  "designator": "C8",
+  "name": "capacitor 4700uF polarized",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_20.png",
+  "snapsPt": [
+   [
+    6.95,
+    11.48
+   ],
+   [
+    81.6,
+    11.46
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p1_21",
+  "page": 1,
+  "rect": [
+   424.0,
+   198.8,
+   513.2,
+   221.4
+  ],
+  "designator": "C5",
+  "name": "capacitor 470uF polarized",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_21.png",
+  "snapsPt": [
+   [
+    6.95,
+    11.49
+   ],
+   [
+    81.6,
+    11.46
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.6
+ },
+ {
+  "id": "p1_22",
+  "page": 1,
+  "rect": [
+   517.0,
+   199.6,
+   607.8,
+   254.8
+  ],
+  "designator": "RV",
+  "name": "adjustable resistor",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_22.png",
+  "snapsPt": [
+   [
+    7.93,
+    9.96
+   ],
+   [
+    83.05,
+    10.26
+   ],
+   [
+    44.03,
+    46.94
+   ]
+  ],
+  "widthPt": 90.8,
+  "heightPt": 55.2
+ },
+ {
+  "id": "p1_23",
+  "page": 1,
+  "rect": [
+   612.9,
+   206.9,
+   702.2,
+   257.5
+  ],
+  "designator": "U4",
+  "name": "power amplifier IC",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_23.png",
+  "snapsPt": [
+   [
+    7.93,
+    7.66
+   ],
+   [
+    46.48,
+    7.66
+   ],
+   [
+    82.65,
+    7.36
+   ],
+   [
+    7.48,
+    44.28
+   ],
+   [
+    82.65,
+    44.58
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 50.6
+ },
+ {
+  "id": "p1_24",
+  "page": 1,
+  "rect": [
+   714.6,
+   211.7,
+   769.8,
+   302.5
+  ],
+  "designator": "Q2",
+  "name": "NPN transistor",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_24.png",
+  "snapsPt": [
+   [
+    45.35,
+    8.14
+   ],
+   [
+    8.45,
+    44.39
+   ],
+   [
+    5.9,
+    81.0
+   ],
+   [
+    45.03,
+    83.28
+   ]
+  ],
+  "widthPt": 55.2,
+  "heightPt": 90.8
+ },
+ {
+  "id": "p1_25",
+  "page": 1,
+  "rect": [
+   423.7,
+   249.8,
+   512.8,
+   272.6
+  ],
+  "designator": "CV",
+  "name": "variable capacitor",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_25.png",
+  "snapsPt": [
+   [
+    7.07,
+    11.66
+   ],
+   [
+    81.67,
+    11.68
+   ]
+  ],
+  "widthPt": 89.1,
+  "heightPt": 22.8
+ },
+ {
+  "id": "p1_26",
+  "page": 1,
+  "rect": [
+   424.2,
+   276.1,
+   513.4,
+   298.8
+  ],
+  "designator": "A1",
+  "name": "antenna coil",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_26.png",
+  "snapsPt": [
+   [
+    7.65,
+    11.16
+   ],
+   [
+    82.25,
+    11.18
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p1_27",
+  "page": 1,
+  "rect": [
+   526.0,
+   259.1,
+   598.7,
+   348.4
+  ],
+  "designator": "B1",
+  "name": "battery holder 2xAA",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_27.png",
+  "snapsPt": [
+   [
+    12.48,
+    7.36
+   ],
+   [
+    12.48,
+    81.98
+   ]
+  ],
+  "widthPt": 72.7,
+  "heightPt": 89.3
+ },
+ {
+  "id": "p1_28",
+  "page": 1,
+  "rect": [
+   611.4,
+   260.8,
+   704.8,
+   353.0
+  ],
+  "designator": "U6",
+  "name": "recording IC",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_28.png",
+  "snapsPt": [],
+  "widthPt": 93.4,
+  "heightPt": 92.2
+ },
+ {
+  "id": "p1_29",
+  "page": 1,
+  "rect": [
+   710.4,
+   283.0,
+   765.5,
+   373.7
+  ],
+  "designator": "U5",
+  "name": "infrared circuit",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_29.png",
+  "snapsPt": [
+   [
+    10.1,
+    9.7
+   ],
+   [
+    49.23,
+    11.98
+   ],
+   [
+    10.4,
+    46.88
+   ],
+   [
+    47.15,
+    46.85
+   ],
+   [
+    10.07,
+    82.95
+   ]
+  ],
+  "widthPt": 55.1,
+  "heightPt": 90.7
+ },
+ {
+  "id": "p1_30",
+  "page": 1,
+  "rect": [
+   47.9,
+   314.4,
+   64.2,
+   330.8
+  ],
+  "designator": "W1x",
+  "name": "snap wire 1",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_30.png",
+  "snapsPt": [
+   [
+    8.2,
+    8.23
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_31",
+  "page": 1,
+  "rect": [
+   71.2,
+   314.4,
+   125.5,
+   331.5
+  ],
+  "designator": "W2x",
+  "name": "snap wire 2",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_31.png",
+  "snapsPt": [
+   [
+    8.76,
+    8.75
+   ],
+   [
+    45.99,
+    8.75
+   ]
+  ],
+  "widthPt": 54.3,
+  "heightPt": 17.1
+ },
+ {
+  "id": "p1_32",
+  "page": 1,
+  "rect": [
+   136.8,
+   314.4,
+   228.0,
+   331.2
+  ],
+  "designator": "W3x",
+  "name": "snap wire 3",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_32.png",
+  "snapsPt": [
+   [
+    8.5,
+    8.65
+   ],
+   [
+    47.1,
+    8.65
+   ],
+   [
+    83.07,
+    8.65
+   ]
+  ],
+  "widthPt": 91.2,
+  "heightPt": 16.8
+ },
+ {
+  "id": "p1_33",
+  "page": 1,
+  "rect": [
+   235.0,
+   314.4,
+   364.8,
+   331.1
+  ],
+  "designator": "W4x",
+  "name": "snap wire 4",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_33.png",
+  "snapsPt": [
+   [
+    8.67,
+    8.68
+   ],
+   [
+    47.22,
+    8.65
+   ],
+   [
+    85.72,
+    8.65
+   ],
+   [
+    121.77,
+    8.68
+   ]
+  ],
+  "widthPt": 129.8,
+  "heightPt": 16.7
+ },
+ {
+  "id": "p1_34",
+  "page": 1,
+  "rect": [
+   424.6,
+   301.0,
+   513.8,
+   323.7
+  ],
+  "designator": "L1",
+  "name": "lamp 2.5V",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_34.png",
+  "snapsPt": [
+   [
+    7.55,
+    10.55
+   ],
+   [
+    82.2,
+    10.55
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p1_35",
+  "page": 1,
+  "rect": [
+   33.8,
+   333.1,
+   199.7,
+   349.8
+  ],
+  "designator": "W5x",
+  "name": "snap wire 5",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_35.png",
+  "snapsPt": [
+   [
+    8.6,
+    8.6
+   ],
+   [
+    45.86,
+    8.6
+   ],
+   [
+    83.22,
+    8.63
+   ],
+   [
+    121.79,
+    8.6
+   ],
+   [
+    157.75,
+    8.55
+   ]
+  ],
+  "widthPt": 165.9,
+  "heightPt": 16.7
+ },
+ {
+  "id": "p1_36",
+  "page": 1,
+  "rect": [
+   212.6,
+   333.9,
+   416.3,
+   350.5
+  ],
+  "designator": "W6x",
+  "name": "snap wire 6",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_36.png",
+  "snapsPt": [
+   [
+    83.57,
+    8.3
+   ],
+   [
+    121.13,
+    8.4
+   ],
+   [
+    158.89,
+    8.4
+   ],
+   [
+    8.55,
+    8.7
+   ],
+   [
+    46.06,
+    8.7
+   ],
+   [
+    196.2,
+    8.63
+   ]
+  ],
+  "widthPt": 203.7,
+  "heightPt": 16.6
+ },
+ {
+  "id": "p1_37",
+  "page": 1,
+  "rect": [
+   425.1,
+   327.8,
+   514.3,
+   350.5
+  ],
+  "designator": "L2",
+  "name": "lamp 6V",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_37.png",
+  "snapsPt": [
+   [
+    7.43,
+    10.6
+   ],
+   [
+    82.08,
+    10.6
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p1_38",
+  "page": 1,
+  "rect": [
+   47.9,
+   351.8,
+   289.2,
+   368.3
+  ],
+  "designator": "W7x",
+  "name": "snap wire 7",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_38.png",
+  "snapsPt": [
+   [
+    8.4,
+    8.85
+   ],
+   [
+    46.56,
+    8.87
+   ],
+   [
+    83.87,
+    8.95
+   ],
+   [
+    121.28,
+    8.95
+   ],
+   [
+    158.73,
+    8.75
+   ],
+   [
+    196.19,
+    8.85
+   ],
+   [
+    233.75,
+    8.77
+   ]
+  ],
+  "widthPt": 241.3,
+  "heightPt": 16.5
+ },
+ {
+  "id": "p1_39",
+  "page": 1,
+  "rect": [
+   324.4,
+   361.4,
+   414.2,
+   413.3
+  ],
+  "designator": "T1",
+  "name": "transformer",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_39.png",
+  "snapsPt": [
+   [
+    7.1,
+    7.03
+   ],
+   [
+    82.3,
+    6.77
+   ],
+   [
+    6.82,
+    44.47
+   ],
+   [
+    44.7,
+    44.47
+   ],
+   [
+    82.5,
+    44.52
+   ]
+  ],
+  "widthPt": 89.8,
+  "heightPt": 51.9
+ },
+ {
+  "id": "p1_40",
+  "page": 1,
+  "rect": [
+   425.4,
+   352.3,
+   514.6,
+   375.0
+  ],
+  "designator": "L4",
+  "name": "lamp 4.5V",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_40.png",
+  "snapsPt": [
+   [
+    7.52,
+    10.6
+   ],
+   [
+    82.17,
+    10.6
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p1_41",
+  "page": 1,
+  "rect": [
+   521.0,
+   352.0,
+   611.5,
+   441.2
+  ],
+  "designator": "B3",
+  "name": "battery holder 3xAA",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_41.png",
+  "snapsPt": [
+   [
+    11.51,
+    7.0
+   ],
+   [
+    11.51,
+    81.57
+   ]
+  ],
+  "widthPt": 90.5,
+  "heightPt": 89.2
+ },
+ {
+  "id": "p1_42",
+  "page": 1,
+  "rect": [
+   614.8,
+   356.4,
+   704.6,
+   408.5
+  ],
+  "designator": "U7",
+  "name": "motion detector",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_42.png",
+  "snapsPt": [
+   [
+    7.5,
+    44.64
+   ],
+   [
+    45.13,
+    44.64
+   ],
+   [
+    82.8,
+    44.64
+   ]
+  ],
+  "widthPt": 89.8,
+  "heightPt": 52.1
+ },
+ {
+  "id": "p1_43",
+  "page": 1,
+  "rect": [
+   28.9,
+   375.7,
+   118.1,
+   405.5
+  ],
+  "designator": "SP",
+  "name": "speaker",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_43.png",
+  "snapsPt": [
+   [
+    7.0,
+    15.0
+   ],
+   [
+    81.6,
+    15.0
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 29.8
+ },
+ {
+  "id": "p1_44",
+  "page": 1,
+  "rect": [
+   125.1,
+   376.6,
+   214.3,
+   405.0
+  ],
+  "designator": "WC",
+  "name": "whistle chip",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_44.png",
+  "snapsPt": [
+   [
+    7.35,
+    14.32
+   ],
+   [
+    81.95,
+    14.3
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 28.4
+ },
+ {
+  "id": "p1_45",
+  "page": 1,
+  "rect": [
+   225.9,
+   376.0,
+   315.1,
+   398.7
+  ],
+  "designator": "M1",
+  "name": "motor",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_45.png",
+  "snapsPt": [
+   [
+    7.33,
+    11.15
+   ],
+   [
+    81.92,
+    11.15
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p1_46",
+  "page": 1,
+  "rect": [
+   227.9,
+   402.2,
+   321.4,
+   495.7
+  ],
+  "designator": "FANBLADE",
+  "name": "fan blade (red)",
+  "accessory": true,
+  "jumper": false,
+  "file": "parts/p1_46.png",
+  "snapsPt": [],
+  "widthPt": 93.5,
+  "heightPt": 93.5
+ },
+ {
+  "id": "p1_47",
+  "page": 1,
+  "rect": [
+   425.6,
+   377.6,
+   514.8,
+   400.4
+  ],
+  "designator": "W1",
+  "name": "buzzer",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_47.png",
+  "snapsPt": [
+   [
+    7.65,
+    11.29
+   ],
+   [
+    82.3,
+    11.29
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.8
+ },
+ {
+  "id": "p1_48",
+  "page": 1,
+  "rect": [
+   425.8,
+   403.5,
+   515.0,
+   426.3
+  ],
+  "designator": "X1",
+  "name": "microphone",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_48.png",
+  "snapsPt": [
+   [
+    7.65,
+    11.29
+   ],
+   [
+    82.3,
+    11.29
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.8
+ },
+ {
+  "id": "p1_49",
+  "page": 1,
+  "rect": [
+   716.0,
+   380.6,
+   767.3,
+   469.8
+  ],
+  "designator": "B5",
+  "name": "B5 module",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_49.png",
+  "snapsPt": [
+   [
+    44.27,
+    6.65
+   ],
+   [
+    14.15,
+    15.63
+   ],
+   [
+    14.2,
+    29.29
+   ],
+   [
+    44.27,
+    44.32
+   ],
+   [
+    44.27,
+    81.94
+   ]
+  ],
+  "widthPt": 51.3,
+  "heightPt": 89.2
+ },
+ {
+  "id": "p1_50",
+  "page": 1,
+  "rect": [
+   29.0,
+   415.9,
+   118.2,
+   438.7
+  ],
+  "designator": "D1",
+  "name": "LED red",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_50.png",
+  "snapsPt": [
+   [
+    7.12,
+    11.49
+   ],
+   [
+    81.67,
+    11.49
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.8
+ },
+ {
+  "id": "p1_51",
+  "page": 1,
+  "rect": [
+   125.6,
+   416.3,
+   214.8,
+   438.9
+  ],
+  "designator": "S1",
+  "name": "slide switch",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_51.png",
+  "snapsPt": [
+   [
+    6.9,
+    11.37
+   ],
+   [
+    81.55,
+    11.37
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.6
+ },
+ {
+  "id": "p1_52",
+  "page": 1,
+  "rect": [
+   325.1,
+   418.5,
+   415.8,
+   473.7
+  ],
+  "designator": "T2",
+  "name": "T2 module",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_52.png",
+  "snapsPt": [
+   [
+    46.85,
+    7.94
+   ],
+   [
+    9.7,
+    44.99
+   ],
+   [
+    82.92,
+    44.99
+   ]
+  ],
+  "widthPt": 90.7,
+  "heightPt": 55.2
+ },
+ {
+  "id": "p1_53",
+  "page": 1,
+  "rect": [
+   426.3,
+   431.9,
+   515.5,
+   454.7
+  ],
+  "designator": "F1",
+  "name": "fuse",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_53.png",
+  "snapsPt": [
+   [
+    6.95,
+    11.64
+   ],
+   [
+    81.55,
+    11.67
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.8
+ },
+ {
+  "id": "p1_54",
+  "page": 1,
+  "rect": [
+   613.7,
+   410.5,
+   704.8,
+   541.1
+  ],
+  "designator": "D7",
+  "name": "7-segment display",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_54.png",
+  "snapsPt": [
+   [
+    9.05,
+    8.1
+   ],
+   [
+    45.9,
+    8.1
+   ],
+   [
+    82.82,
+    7.92
+   ],
+   [
+    8.65,
+    45.31
+   ],
+   [
+    82.82,
+    45.61
+   ],
+   [
+    8.75,
+    83.98
+   ],
+   [
+    82.5,
+    83.78
+   ],
+   [
+    8.35,
+    121.19
+   ],
+   [
+    82.5,
+    121.52
+   ]
+  ],
+  "widthPt": 91.1,
+  "heightPt": 130.6
+ },
+ {
+  "id": "p1_55",
+  "page": 1,
+  "rect": [
+   29.8,
+   440.8,
+   119.0,
+   463.5
+  ],
+  "designator": "D2",
+  "name": "LED green",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_55.png",
+  "snapsPt": [
+   [
+    6.57,
+    11.72
+   ],
+   [
+    81.12,
+    11.72
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p1_56",
+  "page": 1,
+  "rect": [
+   125.6,
+   441.1,
+   214.8,
+   463.8
+  ],
+  "designator": "S2",
+  "name": "press switch",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_56.png",
+  "snapsPt": [
+   [
+    6.9,
+    11.41
+   ],
+   [
+    81.55,
+    11.41
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p1_57",
+  "page": 1,
+  "rect": [
+   433.8,
+   463.2,
+   511.7,
+   552.5
+  ],
+  "designator": "B7",
+  "name": "solar cell",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_57.png",
+  "snapsPt": [
+   [
+    12.43,
+    7.29
+   ],
+   [
+    12.43,
+    81.91
+   ]
+  ],
+  "widthPt": 77.9,
+  "heightPt": 89.3
+ },
+ {
+  "id": "p1_58",
+  "page": 1,
+  "rect": [
+   518.0,
+   443.8,
+   611.3,
+   570.2
+  ],
+  "designator": "B2",
+  "name": "solar cell large",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_58.png",
+  "snapsPt": [
+   [
+    9.91,
+    8.74
+   ],
+   [
+    9.78,
+    115.59
+   ]
+  ],
+  "widthPt": 93.3,
+  "heightPt": 126.4
+ },
+ {
+  "id": "p1_59",
+  "page": 1,
+  "rect": [
+   27.8,
+   490.0,
+   117.0,
+   512.7
+  ],
+  "designator": "D4",
+  "name": "LED black",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_59.png",
+  "snapsPt": [
+   [
+    7.07,
+    11.44
+   ],
+   [
+    81.62,
+    11.44
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p1_60",
+  "page": 1,
+  "rect": [
+   28.8,
+   465.2,
+   118.0,
+   487.9
+  ],
+  "designator": "D3",
+  "name": "diode",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_60.png",
+  "snapsPt": [
+   [
+    7.0,
+    11.54
+   ],
+   [
+    81.6,
+    11.54
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p1_61",
+  "page": 1,
+  "rect": [
+   123.7,
+   491.0,
+   214.4,
+   546.2
+  ],
+  "designator": "S5",
+  "name": "S5 3-terminal switch",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_61.png",
+  "snapsPt": [
+   [
+    8.13,
+    9.91
+   ],
+   [
+    83.22,
+    10.21
+   ],
+   [
+    44.45,
+    46.79
+   ]
+  ],
+  "widthPt": 90.7,
+  "heightPt": 55.2
+ },
+ {
+  "id": "p1_62",
+  "page": 1,
+  "rect": [
+   125.6,
+   466.3,
+   214.7,
+   489.1
+  ],
+  "designator": "S4",
+  "name": "vibration switch",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_62.png",
+  "snapsPt": [
+   [
+    6.85,
+    11.64
+   ],
+   [
+    81.45,
+    11.66
+   ]
+  ],
+  "widthPt": 89.1,
+  "heightPt": 22.8
+ },
+ {
+  "id": "p1_63",
+  "page": 1,
+  "rect": [
+   326.6,
+   476.7,
+   416.0,
+   567.9
+  ],
+  "designator": "S3",
+  "name": "relay",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_63.png",
+  "snapsPt": [
+   [
+    7.85,
+    7.76
+   ],
+   [
+    45.23,
+    7.76
+   ],
+   [
+    82.72,
+    7.51
+   ],
+   [
+    82.72,
+    45.19
+   ],
+   [
+    7.55,
+    83.46
+   ],
+   [
+    82.4,
+    83.21
+   ]
+  ],
+  "widthPt": 89.4,
+  "heightPt": 91.2
+ },
+ {
+  "id": "p1_64",
+  "page": 1,
+  "rect": [
+   27.5,
+   515.7,
+   116.8,
+   538.4
+  ],
+  "designator": "D5",
+  "name": "LED yellow",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_64.png",
+  "snapsPt": [
+   [
+    7.12,
+    11.44
+   ],
+   [
+    81.67,
+    11.44
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p1_65",
+  "page": 1,
+  "rect": [
+   227.6,
+   500.2,
+   316.7,
+   551.6
+  ],
+  "designator": "FM",
+  "name": "FM module",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_65.png",
+  "snapsPt": [],
+  "widthPt": 89.1,
+  "heightPt": 51.4
+ },
+ {
+  "id": "p1_66",
+  "page": 1,
+  "rect": [
+   39.3,
+   553.1,
+   55.6,
+   569.5
+  ],
+  "designator": "JUMPER-green-A",
+  "name": "jumper end green (row1)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_66.png",
+  "snapsPt": [
+   [
+    8.25,
+    8.21
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_67",
+  "page": 1,
+  "rect": [
+   66.0,
+   552.8,
+   82.3,
+   569.2
+  ],
+  "designator": "JUMPER-orange-A",
+  "name": "jumper end orange (row1)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_67.png",
+  "snapsPt": [
+   [
+    8.15,
+    8.16
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_68",
+  "page": 1,
+  "rect": [
+   93.0,
+   552.7,
+   109.3,
+   569.1
+  ],
+  "designator": "JUMPER-purple-A",
+  "name": "jumper end purple (row1)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_68.png",
+  "snapsPt": [
+   [
+    8.15,
+    8.21
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_69",
+  "page": 1,
+  "rect": [
+   121.7,
+   552.4,
+   138.0,
+   568.8
+  ],
+  "designator": "JUMPER-yellow-A",
+  "name": "jumper end yellow (row1)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_69.png",
+  "snapsPt": [
+   [
+    8.2,
+    8.21
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_70",
+  "page": 1,
+  "rect": [
+   150.9,
+   552.8,
+   167.2,
+   569.2
+  ],
+  "designator": "JUMPER-white-A",
+  "name": "jumper end white (row1)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_70.png",
+  "snapsPt": [
+   [
+    8.2,
+    8.16
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_71",
+  "page": 1,
+  "rect": [
+   181.1,
+   553.1,
+   197.4,
+   569.5
+  ],
+  "designator": "JUMPER-gray-A",
+  "name": "jumper end gray (row1)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_71.png",
+  "snapsPt": [
+   [
+    8.25,
+    8.21
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_72",
+  "page": 1,
+  "rect": [
+   237.4,
+   554.2,
+   253.7,
+   570.6
+  ],
+  "designator": "JUMPER-black-A",
+  "name": "jumper end black (row1)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_72.png",
+  "snapsPt": [
+   [
+    8.2,
+    8.16
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_73",
+  "page": 1,
+  "rect": [
+   266.2,
+   554.2,
+   282.5,
+   570.6
+  ],
+  "designator": "JUMPER-blue-A",
+  "name": "jumper end blue (row1)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_73.png",
+  "snapsPt": [
+   [
+    8.25,
+    8.16
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_74",
+  "page": 1,
+  "rect": [
+   616.9,
+   549.2,
+   706.2,
+   599.8
+  ],
+  "designator": "B6",
+  "name": "5V battery/power module",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_74.png",
+  "snapsPt": [
+   [
+    7.47,
+    6.36
+   ],
+   [
+    46.02,
+    6.36
+   ],
+   [
+    82.2,
+    6.06
+   ],
+   [
+    7.02,
+    42.98
+   ],
+   [
+    82.2,
+    43.28
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 50.6
+ },
+ {
+  "id": "p1_75",
+  "page": 1,
+  "rect": [
+   33.7,
+   576.0,
+   50.0,
+   592.4
+  ],
+  "designator": "JUMPER-green-B",
+  "name": "jumper end green (row2)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_75.png",
+  "snapsPt": [
+   [
+    8.1,
+    8.16
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_76",
+  "page": 1,
+  "rect": [
+   60.3,
+   575.7,
+   76.6,
+   592.1
+  ],
+  "designator": "JUMPER-orange-B",
+  "name": "jumper end orange (row2)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_76.png",
+  "snapsPt": [
+   [
+    8.1,
+    8.16
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_77",
+  "page": 1,
+  "rect": [
+   87.3,
+   575.6,
+   103.6,
+   592.0
+  ],
+  "designator": "JUMPER-purple-B",
+  "name": "jumper end purple (row2)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_77.png",
+  "snapsPt": [
+   [
+    8.1,
+    8.21
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_78",
+  "page": 1,
+  "rect": [
+   116.1,
+   575.3,
+   132.4,
+   591.7
+  ],
+  "designator": "JUMPER-yellow-B",
+  "name": "jumper end yellow (row2)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_78.png",
+  "snapsPt": [
+   [
+    8.05,
+    8.21
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_79",
+  "page": 1,
+  "rect": [
+   145.2,
+   575.7,
+   161.6,
+   592.1
+  ],
+  "designator": "JUMPER-white-B",
+  "name": "jumper end white (row2)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_79.png",
+  "snapsPt": [
+   [
+    8.15,
+    8.16
+   ]
+  ],
+  "widthPt": 16.4,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_80",
+  "page": 1,
+  "rect": [
+   175.5,
+   576.0,
+   191.8,
+   592.4
+  ],
+  "designator": "JUMPER-gray-B",
+  "name": "jumper end gray (row2)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_80.png",
+  "snapsPt": [
+   [
+    8.1,
+    8.21
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_81",
+  "page": 1,
+  "rect": [
+   204.2,
+   576.6,
+   220.6,
+   593.0
+  ],
+  "designator": "JUMPER-red-B",
+  "name": "jumper end red (row2)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_81.png",
+  "snapsPt": [
+   [
+    8.25,
+    8.16
+   ]
+  ],
+  "widthPt": 16.4,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_82",
+  "page": 1,
+  "rect": [
+   208.6,
+   555.2,
+   224.9,
+   571.6
+  ],
+  "designator": "JUMPER-red-A",
+  "name": "jumper end red (row1)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_82.png",
+  "snapsPt": [
+   [
+    8.25,
+    8.21
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_83",
+  "page": 1,
+  "rect": [
+   231.9,
+   577.8,
+   248.2,
+   594.2
+  ],
+  "designator": "JUMPER-black-B",
+  "name": "jumper end black (row2)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_83.png",
+  "snapsPt": [
+   [
+    8.2,
+    8.16
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_84",
+  "page": 1,
+  "rect": [
+   260.9,
+   576.7,
+   277.2,
+   593.1
+  ],
+  "designator": "JUMPER-blue-B",
+  "name": "jumper end blue (row2)",
+  "accessory": false,
+  "jumper": true,
+  "file": "parts/p1_84.png",
+  "snapsPt": [
+   [
+    8.15,
+    8.16
+   ]
+  ],
+  "widthPt": 16.3,
+  "heightPt": 16.4
+ },
+ {
+  "id": "p1_85",
+  "page": 1,
+  "rect": [
+   491.7,
+   577.1,
+   580.9,
+   599.8
+  ],
+  "designator": "LAMP",
+  "name": "lamp (unlabelled)",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p1_85.png",
+  "snapsPt": [
+   [
+    7.55,
+    10.58
+   ],
+   [
+    82.2,
+    10.58
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p2_00",
+  "page": 2,
+  "rect": [
+   29.5,
+   13.4,
+   120.2,
+   88.1
+  ],
+  "designator": "M2",
+  "name": "meter",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_00.png",
+  "snapsPt": [
+   [
+    7.48,
+    64.22
+   ],
+   [
+    82.5,
+    64.52
+   ]
+  ],
+  "widthPt": 90.7,
+  "heightPt": 74.7
+ },
+ {
+  "id": "p2_01",
+  "page": 2,
+  "rect": [
+   125.2,
+   13.1,
+   214.3,
+   35.7
+  ],
+  "designator": "?1",
+  "name": "placeholder 2-contact",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_01.png",
+  "snapsPt": [
+   [
+    6.95,
+    11.5
+   ],
+   [
+    81.55,
+    11.47
+   ]
+  ],
+  "widthPt": 89.1,
+  "heightPt": 22.6
+ },
+ {
+  "id": "p2_02",
+  "page": 2,
+  "rect": [
+   222.1,
+   13.2,
+   276.7,
+   103.9
+  ],
+  "designator": "H?",
+  "name": "red battery-type module (label unreadable)",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_02.png",
+  "snapsPt": [
+   [
+    7.75,
+    6.75
+   ],
+   [
+    7.47,
+    81.92
+   ]
+  ],
+  "widthPt": 54.6,
+  "heightPt": 90.7
+ },
+ {
+  "id": "p2_03",
+  "page": 2,
+  "rect": [
+   281.8,
+   14.3,
+   333.9,
+   104.1
+  ],
+  "designator": "B4",
+  "name": "3.6V battery",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_03.png",
+  "snapsPt": [
+   [
+    7.5,
+    7.48
+   ],
+   [
+    7.5,
+    45.15
+   ],
+   [
+    7.5,
+    82.78
+   ]
+  ],
+  "widthPt": 52.1,
+  "heightPt": 89.8
+ },
+ {
+  "id": "p2_04",
+  "page": 2,
+  "rect": [
+   385.6,
+   14.3,
+   476.8,
+   144.9
+  ],
+  "designator": "RX1",
+  "name": "R/C receiver",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_04.png",
+  "snapsPt": [
+   [
+    9.1,
+    8.13
+   ],
+   [
+    45.95,
+    8.13
+   ],
+   [
+    82.87,
+    7.95
+   ],
+   [
+    8.7,
+    45.33
+   ],
+   [
+    82.87,
+    45.63
+   ],
+   [
+    8.8,
+    84.03
+   ],
+   [
+    82.55,
+    83.83
+   ],
+   [
+    8.4,
+    121.23
+   ],
+   [
+    47.05,
+    121.38
+   ],
+   [
+    82.55,
+    121.55
+   ]
+  ],
+  "widthPt": 91.2,
+  "heightPt": 130.6
+ },
+ {
+  "id": "p2_05",
+  "page": 2,
+  "rect": [
+   127.1,
+   40.5,
+   217.8,
+   95.7
+  ],
+  "designator": "?Q",
+  "name": "placeholder 3-contact",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_05.png",
+  "snapsPt": [
+   [
+    46.85,
+    7.93
+   ],
+   [
+    9.75,
+    44.98
+   ],
+   [
+    82.97,
+    44.98
+   ]
+  ],
+  "widthPt": 90.7,
+  "heightPt": 55.2
+ },
+ {
+  "id": "p2_06",
+  "page": 2,
+  "rect": [
+   340.6,
+   15.3,
+   384.8,
+   96.6
+  ],
+  "designator": "ROVER",
+  "name": "rover rear",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_06.png",
+  "snapsPt": [
+   [
+    9.9,
+    9.85
+   ],
+   [
+    34.35,
+    9.45
+   ],
+   [
+    10.5,
+    30.05
+   ],
+   [
+    33.7,
+    29.75
+   ],
+   [
+    10.1,
+    50.7
+   ],
+   [
+    34.1,
+    50.75
+   ],
+   [
+    9.9,
+    70.9
+   ],
+   [
+    34.25,
+    70.9
+   ]
+  ],
+  "widthPt": 44.2,
+  "heightPt": 81.3
+ },
+ {
+  "id": "p2_07",
+  "page": 2,
+  "rect": [
+   480.6,
+   16.9,
+   571.7,
+   147.5
+  ],
+  "designator": "RX2",
+  "name": "deluxe receiver",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_07.png",
+  "snapsPt": [
+   [
+    9.05,
+    8.17
+   ],
+   [
+    45.9,
+    8.17
+   ],
+   [
+    82.82,
+    8.0
+   ],
+   [
+    8.65,
+    45.37
+   ],
+   [
+    82.82,
+    45.67
+   ],
+   [
+    8.75,
+    84.07
+   ],
+   [
+    82.5,
+    83.87
+   ],
+   [
+    8.35,
+    121.27
+   ],
+   [
+    47.0,
+    121.42
+   ],
+   [
+    82.5,
+    121.6
+   ]
+  ],
+  "widthPt": 91.1,
+  "heightPt": 130.6
+ },
+ {
+  "id": "p2_08",
+  "page": 2,
+  "rect": [
+   573.9,
+   17.6,
+   665.0,
+   148.2
+  ],
+  "designator": "U8",
+  "name": "motor control",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_08.png",
+  "snapsPt": [
+   [
+    9.05,
+    8.08
+   ],
+   [
+    45.9,
+    8.08
+   ],
+   [
+    82.82,
+    7.9
+   ],
+   [
+    8.65,
+    45.28
+   ],
+   [
+    82.82,
+    45.58
+   ],
+   [
+    8.75,
+    83.98
+   ],
+   [
+    82.5,
+    83.78
+   ],
+   [
+    8.35,
+    121.18
+   ],
+   [
+    48.15,
+    120.93
+   ],
+   [
+    82.5,
+    121.5
+   ]
+  ],
+  "widthPt": 91.1,
+  "heightPt": 130.6
+ },
+ {
+  "id": "p2_09",
+  "page": 2,
+  "rect": [
+   670.8,
+   15.3,
+   762.0,
+   145.9
+  ],
+  "designator": "U9",
+  "name": "sound & recording",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_09.png",
+  "snapsPt": [
+   [
+    9.95,
+    8.13
+   ],
+   [
+    46.8,
+    8.13
+   ],
+   [
+    83.72,
+    7.95
+   ],
+   [
+    9.55,
+    45.33
+   ],
+   [
+    83.72,
+    45.63
+   ],
+   [
+    9.65,
+    84.03
+   ],
+   [
+    83.4,
+    83.83
+   ],
+   [
+    9.25,
+    121.23
+   ],
+   [
+    47.9,
+    121.38
+   ],
+   [
+    83.4,
+    121.55
+   ]
+  ],
+  "widthPt": 91.2,
+  "heightPt": 130.6
+ },
+ {
+  "id": "p2_10",
+  "page": 2,
+  "rect": [
+   28.3,
+   91.6,
+   119.0,
+   166.3
+  ],
+  "designator": "M5",
+  "name": "meter",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_10.png",
+  "snapsPt": [
+   [
+    7.48,
+    64.18
+   ],
+   [
+    82.5,
+    64.48
+   ]
+  ],
+  "widthPt": 90.7,
+  "heightPt": 74.7
+ },
+ {
+  "id": "p2_11",
+  "page": 2,
+  "rect": [
+   126.9,
+   101.8,
+   220.4,
+   193.3
+  ],
+  "designator": "?U8",
+  "name": "8-pin IC socket",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_11.png",
+  "snapsPt": [],
+  "widthPt": 93.5,
+  "heightPt": 91.5
+ },
+ {
+  "id": "p2_12",
+  "page": 2,
+  "rect": [
+   230.0,
+   108.9,
+   321.0,
+   164.4
+  ],
+  "designator": "PIVOT",
+  "name": "pivot stand",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_12.png",
+  "snapsPt": [
+   [
+    46.23,
+    7.72
+   ],
+   [
+    7.62,
+    45.19
+   ],
+   [
+    83.03,
+    45.45
+   ]
+  ],
+  "widthPt": 91.0,
+  "heightPt": 55.5
+ },
+ {
+  "id": "p2_13",
+  "page": 2,
+  "rect": [
+   334.9,
+   105.5,
+   370.2,
+   138.8
+  ],
+  "designator": "COMPASS",
+  "name": "compass",
+  "accessory": true,
+  "jumper": false,
+  "file": "parts/p2_13.png",
+  "snapsPt": [],
+  "widthPt": 35.3,
+  "heightPt": 33.3
+ },
+ {
+  "id": "p2_14",
+  "page": 2,
+  "rect": [
+   324.9,
+   145.4,
+   380.2,
+   236.1
+  ],
+  "designator": "S6",
+  "name": "switch S6",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_14.png",
+  "snapsPt": [
+   [
+    44.57,
+    8.04
+   ],
+   [
+    7.7,
+    44.32
+   ],
+   [
+    46.85,
+    44.62
+   ],
+   [
+    44.27,
+    83.14
+   ]
+  ],
+  "widthPt": 55.3,
+  "heightPt": 90.7
+ },
+ {
+  "id": "p2_15",
+  "page": 2,
+  "rect": [
+   387.9,
+   148.6,
+   477.2,
+   199.1
+  ],
+  "designator": "U15",
+  "name": "NOT gate",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_15.png",
+  "snapsPt": [
+   [
+    7.05,
+    6.25
+   ],
+   [
+    82.2,
+    6.55
+   ],
+   [
+    7.05,
+    43.43
+   ],
+   [
+    44.62,
+    43.23
+   ],
+   [
+    81.8,
+    43.23
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 50.5
+ },
+ {
+  "id": "p2_16",
+  "page": 2,
+  "rect": [
+   485.9,
+   149.6,
+   575.1,
+   200.1
+  ],
+  "designator": "U18",
+  "name": "NAND gate",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_16.png",
+  "snapsPt": [
+   [
+    7.0,
+    6.3
+   ],
+   [
+    82.15,
+    6.6
+   ],
+   [
+    7.0,
+    43.47
+   ],
+   [
+    44.57,
+    43.27
+   ],
+   [
+    81.75,
+    43.27
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 50.5
+ },
+ {
+  "id": "p2_17",
+  "page": 2,
+  "rect": [
+   606.4,
+   150.2,
+   755.3,
+   284.4
+  ],
+  "designator": "DL",
+  "name": "disc launcher",
+  "accessory": true,
+  "jumper": false,
+  "file": "parts/p2_17.png",
+  "snapsPt": [
+   [
+    140.62,
+    9.8
+   ],
+   [
+    140.62,
+    47.47
+   ],
+   [
+    140.3,
+    85.67
+   ],
+   [
+    140.3,
+    123.4
+   ]
+  ],
+  "widthPt": 148.9,
+  "heightPt": 134.2
+ },
+ {
+  "id": "p2_18",
+  "page": 2,
+  "rect": [
+   29.8,
+   168.8,
+   120.5,
+   243.6
+  ],
+  "designator": "M6",
+  "name": "meter",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_18.png",
+  "snapsPt": [
+   [
+    7.48,
+    64.23
+   ],
+   [
+    82.5,
+    64.53
+   ]
+  ],
+  "widthPt": 90.7,
+  "heightPt": 74.8
+ },
+ {
+  "id": "p2_19",
+  "page": 2,
+  "rect": [
+   229.3,
+   169.7,
+   318.5,
+   192.5
+  ],
+  "designator": "M4",
+  "name": "motor M4",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_19.png",
+  "snapsPt": [
+   [
+    6.92,
+    11.17
+   ],
+   [
+    81.52,
+    11.17
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.8
+ },
+ {
+  "id": "p2_20",
+  "page": 2,
+  "rect": [
+   126.9,
+   197.8,
+   220.4,
+   289.3
+  ],
+  "designator": "U2x",
+  "name": "micro IC socket",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_20.png",
+  "snapsPt": [],
+  "widthPt": 93.5,
+  "heightPt": 91.5
+ },
+ {
+  "id": "p2_21",
+  "page": 2,
+  "rect": [
+   243.9,
+   195.9,
+   309.2,
+   261.8
+  ],
+  "designator": "FAN",
+  "name": "fan blade",
+  "accessory": true,
+  "jumper": false,
+  "file": "parts/p2_21.png",
+  "snapsPt": [],
+  "widthPt": 65.3,
+  "heightPt": 65.9
+ },
+ {
+  "id": "p2_22",
+  "page": 2,
+  "rect": [
+   314.2,
+   213.8,
+   369.4,
+   304.5
+  ],
+  "designator": "U24",
+  "name": "infrared",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_22.png",
+  "snapsPt": [
+   [
+    10.15,
+    9.61
+   ],
+   [
+    47.2,
+    46.76
+   ],
+   [
+    10.12,
+    82.86
+   ]
+  ],
+  "widthPt": 55.2,
+  "heightPt": 90.7
+ },
+ {
+  "id": "p2_23",
+  "page": 2,
+  "rect": [
+   388.7,
+   202.8,
+   477.9,
+   253.4
+  ],
+  "designator": "U16",
+  "name": "AND gate",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_23.png",
+  "snapsPt": [
+   [
+    7.0,
+    6.35
+   ],
+   [
+    82.15,
+    6.65
+   ],
+   [
+    7.0,
+    43.52
+   ],
+   [
+    44.57,
+    43.32
+   ],
+   [
+    81.75,
+    43.32
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 50.6
+ },
+ {
+  "id": "p2_24",
+  "page": 2,
+  "rect": [
+   486.9,
+   203.5,
+   576.1,
+   254.0
+  ],
+  "designator": "U19",
+  "name": "OR gate",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_24.png",
+  "snapsPt": [
+   [
+    7.0,
+    6.3
+   ],
+   [
+    82.15,
+    6.6
+   ],
+   [
+    7.0,
+    43.48
+   ],
+   [
+    44.57,
+    43.28
+   ],
+   [
+    81.75,
+    43.28
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 50.5
+ },
+ {
+  "id": "p2_25",
+  "page": 2,
+  "rect": [
+   28.5,
+   251.2,
+   120.7,
+   344.6
+  ],
+  "designator": "U22",
+  "name": "U22 IC",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_25.png",
+  "snapsPt": [],
+  "widthPt": 92.2,
+  "heightPt": 93.4
+ },
+ {
+  "id": "p2_26",
+  "page": 2,
+  "rect": [
+   241.1,
+   263.8,
+   308.7,
+   329.5
+  ],
+  "designator": "DISC",
+  "name": "motor shaft disc",
+  "accessory": true,
+  "jumper": false,
+  "file": "parts/p2_26.png",
+  "snapsPt": [],
+  "widthPt": 67.6,
+  "heightPt": 65.7
+ },
+ {
+  "id": "p2_27",
+  "page": 2,
+  "rect": [
+   389.8,
+   257.9,
+   479.1,
+   308.5
+  ],
+  "designator": "U17",
+  "name": "NOR/gate U17",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_27.png",
+  "snapsPt": [
+   [
+    7.05,
+    6.35
+   ],
+   [
+    82.2,
+    6.65
+   ],
+   [
+    7.05,
+    43.52
+   ],
+   [
+    44.62,
+    43.32
+   ],
+   [
+    81.8,
+    43.32
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 50.6
+ },
+ {
+  "id": "p2_28",
+  "page": 2,
+  "rect": [
+   486.1,
+   258.6,
+   575.4,
+   309.1
+  ],
+  "designator": "U20",
+  "name": "XOR gate",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_28.png",
+  "snapsPt": [
+   [
+    7.05,
+    6.25
+   ],
+   [
+    82.2,
+    6.55
+   ],
+   [
+    7.05,
+    43.43
+   ],
+   [
+    44.62,
+    43.23
+   ],
+   [
+    81.8,
+    43.23
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 50.5
+ },
+ {
+  "id": "p2_29",
+  "page": 2,
+  "rect": [
+   124.8,
+   299.1,
+   218.3,
+   392.6
+  ],
+  "designator": "PROP",
+  "name": "propeller",
+  "accessory": true,
+  "jumper": false,
+  "file": "parts/p2_29.png",
+  "snapsPt": [],
+  "widthPt": 93.5,
+  "heightPt": 93.5
+ },
+ {
+  "id": "p2_30",
+  "page": 2,
+  "rect": [
+   338.2,
+   315.0,
+   429.0,
+   370.1
+  ],
+  "designator": "JA",
+  "name": "audio jack",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_30.png",
+  "snapsPt": [
+   [
+    7.78,
+    10.05
+   ],
+   [
+    81.05,
+    10.05
+   ],
+   [
+    43.9,
+    47.1
+   ]
+  ],
+  "widthPt": 90.8,
+  "heightPt": 55.1
+ },
+ {
+  "id": "p2_31",
+  "page": 2,
+  "rect": [
+   438.1,
+   314.0,
+   529.3,
+   444.6
+  ],
+  "designator": "U27",
+  "name": "voice changer",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_31.png",
+  "snapsPt": [
+   [
+    9.1,
+    8.15
+   ],
+   [
+    45.95,
+    8.15
+   ],
+   [
+    82.87,
+    7.98
+   ],
+   [
+    8.7,
+    45.35
+   ],
+   [
+    82.87,
+    45.65
+   ],
+   [
+    8.8,
+    84.05
+   ],
+   [
+    82.55,
+    83.85
+   ],
+   [
+    8.4,
+    121.25
+   ],
+   [
+    47.05,
+    121.4
+   ],
+   [
+    82.55,
+    121.58
+   ]
+  ],
+  "widthPt": 91.2,
+  "heightPt": 130.6
+ },
+ {
+  "id": "p2_32",
+  "page": 2,
+  "rect": [
+   706.9,
+   289.7,
+   762.1,
+   380.4
+  ],
+  "designator": "S8",
+  "name": "select switch",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_32.png",
+  "snapsPt": [
+   [
+    45.17,
+    8.08
+   ],
+   [
+    8.3,
+    44.35
+   ],
+   [
+    44.87,
+    83.18
+   ]
+  ],
+  "widthPt": 55.2,
+  "heightPt": 90.7
+ },
+ {
+  "id": "p2_33",
+  "page": 2,
+  "rect": [
+   239.6,
+   338.6,
+   330.3,
+   393.8
+  ],
+  "designator": "RV2",
+  "name": "adjustable resistor RV2",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_33.png",
+  "snapsPt": [
+   [
+    7.83,
+    9.97
+   ],
+   [
+    82.95,
+    10.27
+   ],
+   [
+    43.93,
+    46.95
+   ]
+  ],
+  "widthPt": 90.7,
+  "heightPt": 55.2
+ },
+ {
+  "id": "p2_34",
+  "page": 2,
+  "rect": [
+   537.9,
+   315.7,
+   700.6,
+   439.5
+  ],
+  "designator": "U26",
+  "name": "keyboard",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_34.png",
+  "snapsPt": [
+   [
+    7.4,
+    7.2
+   ],
+   [
+    44.25,
+    7.2
+   ],
+   [
+    81.17,
+    7.03
+   ],
+   [
+    118.5,
+    7.2
+   ],
+   [
+    155.42,
+    7.03
+   ]
+  ],
+  "widthPt": 162.7,
+  "heightPt": 123.8
+ },
+ {
+  "id": "p2_35",
+  "page": 2,
+  "rect": [
+   28.5,
+   351.9,
+   117.8,
+   374.7
+  ],
+  "designator": "D6",
+  "name": "LED white",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_35.png",
+  "snapsPt": [
+   [
+    7.12,
+    11.52
+   ],
+   [
+    81.67,
+    11.52
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 22.8
+ },
+ {
+  "id": "p2_36",
+  "page": 2,
+  "rect": [
+   28.3,
+   380.4,
+   117.6,
+   403.2
+  ],
+  "designator": "D8",
+  "name": "LED color",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_36.png",
+  "snapsPt": [
+   [
+    7.32,
+    11.52
+   ],
+   [
+    81.87,
+    11.52
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 22.8
+ },
+ {
+  "id": "p2_37",
+  "page": 2,
+  "rect": [
+   151.7,
+   391.8,
+   242.4,
+   447.0
+  ],
+  "designator": "S7",
+  "name": "tilt switch",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_37.png",
+  "snapsPt": [
+   [
+    46.15,
+    8.35
+   ],
+   [
+    7.33,
+    44.97
+   ],
+   [
+    82.43,
+    45.27
+   ]
+  ],
+  "widthPt": 90.7,
+  "heightPt": 55.2
+ },
+ {
+  "id": "p2_38",
+  "page": 2,
+  "rect": [
+   243.5,
+   397.6,
+   332.9,
+   420.2
+  ],
+  "designator": "RV3",
+  "name": "adjustable resistor 50 ohm",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_38.png",
+  "snapsPt": [
+   [
+    6.92,
+    12.07
+   ],
+   [
+    81.67,
+    12.07
+   ]
+  ],
+  "widthPt": 89.4,
+  "heightPt": 22.6
+ },
+ {
+  "id": "p2_39",
+  "page": 2,
+  "rect": [
+   339.9,
+   375.6,
+   433.3,
+   467.8
+  ],
+  "designator": "U28",
+  "name": "echo IC",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_39.png",
+  "snapsPt": [],
+  "widthPt": 93.4,
+  "heightPt": 92.2
+ },
+ {
+  "id": "p2_40",
+  "page": 2,
+  "rect": [
+   709.2,
+   388.3,
+   765.3,
+   441.1
+  ],
+  "designator": "DISCO",
+  "name": "disco cover",
+  "accessory": true,
+  "jumper": false,
+  "file": "parts/p2_40.png",
+  "snapsPt": [],
+  "widthPt": 56.1,
+  "heightPt": 52.8
+ },
+ {
+  "id": "p2_41",
+  "page": 2,
+  "rect": [
+   28.5,
+   410.1,
+   117.8,
+   433.0
+  ],
+  "designator": "Q4",
+  "name": "phototransistor",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_41.png",
+  "snapsPt": [
+   [
+    7.12,
+    11.47
+   ],
+   [
+    81.67,
+    11.47
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 22.9
+ },
+ {
+  "id": "p2_42",
+  "page": 2,
+  "rect": [
+   28.5,
+   434.4,
+   117.8,
+   485.0
+  ],
+  "designator": "U23",
+  "name": "strobe IC",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_42.png",
+  "snapsPt": [
+   [
+    7.5,
+    7.24
+   ],
+   [
+    44.62,
+    7.24
+   ],
+   [
+    82.25,
+    7.04
+   ],
+   [
+    7.1,
+    43.97
+   ],
+   [
+    82.25,
+    44.27
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 50.6
+ },
+ {
+  "id": "p2_43",
+  "page": 2,
+  "rect": [
+   246.8,
+   425.4,
+   336.0,
+   455.2
+  ],
+  "designator": "SP2",
+  "name": "speaker 2",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_43.png",
+  "snapsPt": [
+   [
+    7.0,
+    15.04
+   ],
+   [
+    81.6,
+    15.04
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 29.8
+ },
+ {
+  "id": "p2_44",
+  "page": 2,
+  "rect": [
+   120.5,
+   439.1,
+   209.7,
+   489.2
+  ],
+  "designator": "M7",
+  "name": "light motor",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_44.png",
+  "snapsPt": [
+   [
+    7.28,
+    24.74
+   ],
+   [
+    81.88,
+    24.74
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 50.1
+ },
+ {
+  "id": "p2_46",
+  "page": 2,
+  "rect": [
+   203.2,
+   458.9,
+   307.6,
+   609.6
+  ],
+  "designator": "U30",
+  "name": "light tunnel",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_46.png",
+  "snapsPt": [],
+  "widthPt": 104.4,
+  "heightPt": 150.7
+ },
+ {
+  "id": "p2_47",
+  "page": 2,
+  "rect": [
+   437.9,
+   450.5,
+   530.0,
+   546.8
+  ],
+  "designator": "AF",
+  "name": "air fountain module (label unreadable)",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_47.png",
+  "snapsPt": [
+   [
+    8.05,
+    88.62
+   ],
+   [
+    83.22,
+    88.84
+   ]
+  ],
+  "widthPt": 92.1,
+  "heightPt": 96.3
+ },
+ {
+  "id": "p2_48",
+  "page": 2,
+  "rect": [
+   540.0,
+   453.5,
+   670.7,
+   544.7
+  ],
+  "designator": "U29",
+  "name": "LED matrix",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_48.png",
+  "snapsPt": [
+   [
+    9.04,
+    8.35
+   ],
+   [
+    46.54,
+    8.73
+   ],
+   [
+    85.16,
+    8.73
+   ],
+   [
+    122.29,
+    9.1
+   ],
+   [
+    9.04,
+    46.98
+   ],
+   [
+    122.29,
+    46.23
+   ],
+   [
+    9.36,
+    82.63
+   ],
+   [
+    46.49,
+    82.5
+   ],
+   [
+    85.14,
+    82.98
+   ],
+   [
+    122.64,
+    82.85
+   ]
+  ],
+  "widthPt": 130.7,
+  "heightPt": 91.2
+ },
+ {
+  "id": "p2_49",
+  "page": 2,
+  "rect": [
+   673.2,
+   448.4,
+   763.8,
+   504.6
+  ],
+  "designator": "DM",
+  "name": "DM module (label unreadable)",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_49.png",
+  "snapsPt": [
+   [
+    29.2,
+    7.77
+   ],
+   [
+    29.22,
+    18.89
+   ],
+   [
+    6.65,
+    48.47
+   ],
+   [
+    81.82,
+    48.69
+   ]
+  ],
+  "widthPt": 90.6,
+  "heightPt": 56.2
+ },
+ {
+  "id": "p2_50",
+  "page": 2,
+  "rect": [
+   31.1,
+   490.5,
+   120.3,
+   513.3
+  ],
+  "designator": "D9",
+  "name": "LED blue",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_50.png",
+  "snapsPt": [
+   [
+    7.08,
+    11.49
+   ],
+   [
+    81.63,
+    11.49
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.8
+ },
+ {
+  "id": "p2_52",
+  "page": 2,
+  "rect": [
+   337.6,
+   474.9,
+   428.2,
+   529.6
+  ],
+  "designator": "GM",
+  "name": "gear motor module (label unreadable)",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_52.png",
+  "snapsPt": [
+   [
+    6.65,
+    46.91
+   ],
+   [
+    81.82,
+    47.14
+   ]
+  ],
+  "widthPt": 90.6,
+  "heightPt": 54.7
+ },
+ {
+  "id": "p2_53",
+  "page": 2,
+  "rect": [
+   30.4,
+   519.0,
+   120.5,
+   541.7
+  ],
+  "designator": "D10",
+  "name": "LED yellow (rev)",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_53.png",
+  "snapsPt": [
+   [
+    7.02,
+    11.44
+   ],
+   [
+    81.57,
+    11.44
+   ]
+  ],
+  "widthPt": 90.1,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p2_55",
+  "page": 2,
+  "rect": [
+   673.2,
+   509.3,
+   762.4,
+   573.0
+  ],
+  "designator": "M8",
+  "name": "prog fan motor",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p2_55.png",
+  "snapsPt": [
+   [
+    7.5,
+    20.34
+   ],
+   [
+    82.25,
+    20.14
+   ],
+   [
+    7.1,
+    57.06
+   ],
+   [
+    45.52,
+    57.09
+   ],
+   [
+    82.25,
+    57.36
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 63.7
+ },
+ {
+  "id": "p3_00",
+  "page": 3,
+  "rect": [
+   46.2,
+   28.9,
+   135.5,
+   51.6
+  ],
+  "designator": "D11",
+  "name": "LED blink",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p3_00.png",
+  "snapsPt": [
+   [
+    7.17,
+    11.48
+   ],
+   [
+    81.72,
+    11.48
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p3_01",
+  "page": 3,
+  "rect": [
+   49.0,
+   54.9,
+   138.2,
+   77.7
+  ],
+  "designator": "D12",
+  "name": "LED color 2",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p3_01.png",
+  "snapsPt": [
+   [
+    7.27,
+    11.52
+   ],
+   [
+    81.83,
+    11.52
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.8
+ },
+ {
+  "id": "p3_02",
+  "page": 3,
+  "rect": [
+   49.8,
+   81.8,
+   139.1,
+   104.5
+  ],
+  "designator": "S9",
+  "name": "reed switch",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p3_02.png",
+  "snapsPt": [
+   [
+    7.17,
+    11.43
+   ],
+   [
+    81.72,
+    11.43
+   ]
+  ],
+  "widthPt": 89.3,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p3_03",
+  "page": 3,
+  "rect": [
+   49.9,
+   109.6,
+   139.1,
+   138.0
+  ],
+  "designator": "U32",
+  "name": "melody IC",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p3_03.png",
+  "snapsPt": [
+   [
+    7.4,
+    14.3
+   ],
+   [
+    82.0,
+    14.27
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 28.4
+ },
+ {
+  "id": "p3_04",
+  "page": 3,
+  "rect": [
+   50.3,
+   143.4,
+   105.5,
+   234.1
+  ],
+  "designator": "M9",
+  "name": "M9 motor",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p3_04.png",
+  "snapsPt": [
+   [
+    10.15,
+    9.67
+   ],
+   [
+    11.75,
+    47.07
+   ],
+   [
+    47.2,
+    46.82
+   ],
+   [
+    10.13,
+    82.92
+   ]
+  ],
+  "widthPt": 55.2,
+  "heightPt": 90.7
+ },
+ {
+  "id": "p3_05",
+  "page": 3,
+  "rect": [
+   114.4,
+   181.6,
+   152.2,
+   220.7
+  ],
+  "designator": "P3",
+  "name": "three-piece part (unidentified)",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p3_05.png",
+  "snapsPt": [],
+  "widthPt": 37.8,
+  "heightPt": 39.1
+ },
+ {
+  "id": "p3_08",
+  "page": 3,
+  "rect": [
+   47.9,
+   271.0,
+   178.5,
+   362.1
+  ],
+  "designator": "U31",
+  "name": "Snapino",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p3_08.png",
+  "snapsPt": [],
+  "widthPt": 130.6,
+  "heightPt": 91.1
+ },
+ {
+  "id": "p3_10",
+  "page": 3,
+  "rect": [
+   53.2,
+   376.7,
+   142.4,
+   399.4
+  ],
+  "designator": "B8",
+  "name": "battery/power jack B8",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p3_10.png",
+  "snapsPt": [
+   [
+    7.57,
+    11.48
+   ],
+   [
+    82.28,
+    11.48
+   ]
+  ],
+  "widthPt": 89.2,
+  "heightPt": 22.7
+ },
+ {
+  "id": "p3_11",
+  "page": 3,
+  "rect": [
+   62.4,
+   418.8,
+   155.8,
+   511.0
+  ],
+  "designator": "U33",
+  "name": "SC controller",
+  "accessory": false,
+  "jumper": false,
+  "file": "parts/p3_11.png",
+  "snapsPt": [],
+  "widthPt": 93.4,
+  "heightPt": 92.2
+ }
+]

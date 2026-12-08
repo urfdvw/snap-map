@@ -1,0 +1,45 @@
+{
+  "uuid": "a551f9d3-48bc-4ff2-816f-0549af7078eb",
+  "id": "wire-6",
+  "name": "Snap Wire 6",
+  "type": "wire",
+  "values": [],
+  "size": {
+    "w": 5.43,
+    "h": 0.44
+  },
+  "contacts": [
+    {
+      "x": 0.22,
+      "y": 0.22
+    },
+    {
+      "x": 1.22,
+      "y": 0.22
+    },
+    {
+      "x": 2.22,
+      "y": 0.22
+    },
+    {
+      "x": 3.22,
+      "y": 0.22
+    },
+    {
+      "x": 4.22,
+      "y": 0.22
+    },
+    {
+      "x": 5.22,
+      "y": 0.22
+    }
+  ],
+  "labels": [
+    {
+      "text": "6",
+      "x": 2.8,
+      "y": 0.22
+    }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 543 44\"><rect x=\"22\" y=\"8\" width=\"500\" height=\"28\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"22\" r=\"20\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"522\" cy=\"22\" r=\"20\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"22\" y=\"9\" width=\"500\" height=\"26\" fill=\"#0000ff\"/><circle cx=\"122\" cy=\"22\" r=\"20\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"222\" cy=\"22\" r=\"20\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"322\" cy=\"22\" r=\"20\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"422\" cy=\"22\" r=\"20\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"22\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"22\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"122\" cy=\"22\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"122\" cy=\"22\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"222\" cy=\"22\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"222\" cy=\"22\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"322\" cy=\"22\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"322\" cy=\"22\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"422\" cy=\"22\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"422\" cy=\"22\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"522\" cy=\"22\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"522\" cy=\"22\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"280\" y=\"29\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#fff\" text-anchor=\"middle\">6</text></svg>"
+}

@@ -1,0 +1,33 @@
+{
+  "uuid": "66228609-e06a-4fd4-a983-0691f2515e99",
+  "id": "wire-3",
+  "name": "Snap Wire 3",
+  "type": "wire",
+  "values": [],
+  "size": {
+    "w": 2.43,
+    "h": 0.45
+  },
+  "contacts": [
+    {
+      "x": 0.23,
+      "y": 0.23
+    },
+    {
+      "x": 1.23,
+      "y": 0.23
+    },
+    {
+      "x": 2.23,
+      "y": 0.23
+    }
+  ],
+  "labels": [
+    {
+      "text": "3",
+      "x": 0.8,
+      "y": 0.23
+    }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 243 45\"><rect x=\"23\" y=\"9\" width=\"200\" height=\"28\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"23\" cy=\"23\" r=\"21\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"223\" cy=\"23\" r=\"21\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"23\" y=\"10\" width=\"200\" height=\"26\" fill=\"#0000ff\"/><circle cx=\"123\" cy=\"23\" r=\"21\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"23\" cy=\"23\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"23\" cy=\"23\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"123\" cy=\"23\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"123\" cy=\"23\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"223\" cy=\"23\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"223\" cy=\"23\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"80\" y=\"30\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#fff\" text-anchor=\"middle\">3</text></svg>"
+}

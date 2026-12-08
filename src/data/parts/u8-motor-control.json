@@ -1,0 +1,27 @@
+{
+  "uuid": "a3b1c2d4-5e6f-4a7b-8c9d-0e1f2a3b4c02",
+  "id": "u8-motor-control",
+  "name": "U8 Motor Control",
+  "type": "module",
+  "values": [],
+  "size": { "w": 2.43, "h": 3.48 },
+  "contacts": [
+    { "x": 0.22, "y": 0.22 },
+    { "x": 1.22, "y": 0.22 },
+    { "x": 2.22, "y": 0.22 },
+    { "x": 0.22, "y": 1.22 },
+    { "x": 2.22, "y": 1.22 },
+    { "x": 0.22, "y": 2.22 },
+    { "x": 2.22, "y": 2.22 },
+    { "x": 0.22, "y": 3.22 },
+    { "x": 1.22, "y": 3.22 },
+    { "x": 2.22, "y": 3.22 }
+  ],
+  "labels": [
+    { "text": "U8", "x": 1.22, "y": 1.2 },
+    { "text": "MOTOR CONTROL", "x": 1.22, "y": 2.05 },
+    { "text": "+", "x": 1.22, "y": 0.6 },
+    { "text": "-", "x": 1.22, "y": 2.95 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 243 348\"><rect x=\"2\" y=\"2\" width=\"239\" height=\"344\" rx=\"16\" fill=\"#2ecc2e\" stroke=\"#000\" stroke-width=\"3\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"22\" cy=\"22\" r=\"12\"/><circle cx=\"122\" cy=\"22\" r=\"12\"/><circle cx=\"222\" cy=\"22\" r=\"12\"/><circle cx=\"22\" cy=\"122\" r=\"12\"/><circle cx=\"222\" cy=\"122\" r=\"12\"/><circle cx=\"22\" cy=\"222\" r=\"12\"/><circle cx=\"222\" cy=\"222\" r=\"12\"/><circle cx=\"22\" cy=\"322\" r=\"12\"/><circle cx=\"122\" cy=\"322\" r=\"12\"/><circle cx=\"222\" cy=\"322\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"22\" cy=\"22\" r=\"5\"/><circle cx=\"122\" cy=\"22\" r=\"5\"/><circle cx=\"222\" cy=\"22\" r=\"5\"/><circle cx=\"22\" cy=\"122\" r=\"5\"/><circle cx=\"222\" cy=\"122\" r=\"5\"/><circle cx=\"22\" cy=\"222\" r=\"5\"/><circle cx=\"222\" cy=\"222\" r=\"5\"/><circle cx=\"22\" cy=\"322\" r=\"5\"/><circle cx=\"122\" cy=\"322\" r=\"5\"/><circle cx=\"222\" cy=\"322\" r=\"5\"/></g><g font-family=\"serif\" fill=\"#fff\" text-anchor=\"middle\"><text font-family=\"serif\" fill=\"#fff\" text-anchor=\"middle\" x=\"130\" y=\"72\" font-size=\"34\">+</text><text font-family=\"serif\" fill=\"#fff\" text-anchor=\"middle\" x=\"130\" y=\"140\" font-size=\"42\">U8</text><text font-family=\"serif\" fill=\"#fff\" text-anchor=\"middle\" x=\"130\" y=\"203\" font-size=\"18\">MOTOR</text><text font-family=\"serif\" fill=\"#fff\" text-anchor=\"middle\" x=\"130\" y=\"225\" font-size=\"18\">CONTROL</text><text font-family=\"serif\" fill=\"#fff\" text-anchor=\"middle\" x=\"130\" y=\"305\" font-size=\"40\">-</text></g></svg>"
+}

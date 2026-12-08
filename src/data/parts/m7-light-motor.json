@@ -1,0 +1,19 @@
+{
+  "uuid": "ccb8570f-01d5-4ef9-9a6a-200f0596e85e",
+  "id": "m7-light-motor",
+  "name": "M7 Light Motor",
+  "type": "motor",
+  "values": [],
+  "size": { "w": 2.38, "h": 1.34 },
+  "contacts": [
+    { "x": 0.19, "y": 0.66 },
+    { "x": 2.18, "y": 0.66 }
+  ],
+  "labels": [
+    { "text": "LIGHT", "x": 0.55, "y": 0.5 },
+    { "text": "MOTOR", "x": 0.55, "y": 0.9 },
+    { "text": "M7", "x": 1.28, "y": 0.66 },
+    { "text": "+", "x": 1.95, "y": 0.45 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 134\"><rect x=\"1\" y=\"39\" width=\"236\" height=\"55\" rx=\"12\" fill=\"#c0c0c0\" stroke=\"#000\" stroke-width=\"2.5\"/><path d=\"M19 66H219\" stroke=\"#f00\" stroke-width=\"4\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"19\" cy=\"66\" r=\"12\"/><circle cx=\"218\" cy=\"66\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"19\" cy=\"66\" r=\"5\"/><circle cx=\"218\" cy=\"66\" r=\"5\"/></g><path d=\"M42 6L52 -2L146 70L130 84Z\" fill=\"#c0c0c0\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M125 60L148 62L232 112L218 128Z\" fill=\"#c0c0c0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"123\" cy=\"66\" r=\"31\" fill=\"#c0c0c0\" stroke=\"#f00\" stroke-width=\"3\"/><circle cx=\"123\" cy=\"66\" r=\"24\" fill=\"#f00\"/><circle cx=\"158\" cy=\"96\" r=\"7\" fill=\"#2a9a3a\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"178\" cy=\"106\" r=\"7\" fill=\"#ffee00\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"198\" cy=\"119\" r=\"7\" fill=\"#f00\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"123\" y=\"74\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"24\" text-anchor=\"middle\" fill=\"#fff\">M7</text><g fill=\"#f00\" font-family=\"serif\" font-size=\"10\"><text x=\"42\" y=\"56\" textLength=\"30\">LIGHT</text><text x=\"42\" y=\"84\" textLength=\"30\">MOTOR</text></g><text x=\"176\" y=\"62\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"26\" text-anchor=\"middle\" fill=\"#f00\">+</text></svg>"
+}

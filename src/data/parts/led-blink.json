@@ -1,0 +1,17 @@
+{
+  "uuid": "d417e17e-9856-4805-9961-facf577a3971",
+  "id": "led-blink",
+  "name": "LED Blink",
+  "type": "led",
+  "values": [],
+  "size": { "w": 2.38, "h": 0.61 },
+  "contacts": [
+    { "x": 0.19, "y": 0.3 },
+    { "x": 2.19, "y": 0.3 }
+  ],
+  "labels": [
+    { "text": "D11", "x": 0.6, "y": 0.2 },
+    { "text": "BLINK", "x": 1.9, "y": 0.52 }
+  ],
+  "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 238 61\"><rect x='1.5' y='1.5' width='235' height='58' rx='10' fill='#ee1111' stroke='#000' stroke-width='3'/><g stroke='#fff' stroke-width='4' fill='none'><path d='M19 30H98M140 30H219'/><path d='M98 8V52L140 30Z'/><path d='M140 10V50'/><path d='M60 44H92M76 36V52' stroke-width='3'/></g><g stroke='#fff' stroke-width='2'><path d='M150 18L162 8M158 20L170 10'/></g><g fill='#e0e0e0' stroke='#000' stroke-width='2'><circle cx='19' cy='30' r='12'/><circle cx='219' cy='30' r='12'/></g><g fill='#9a9a9a' stroke='#000' stroke-width='1.5'><circle cx='19' cy='30' r='5'/><circle cx='219' cy='30' r='5'/></g><g fill='#fff' font-family='sans-serif' font-weight='bold'><text x='46' y='19' font-size='18'>D1</text><text x='60' y='37' font-size='18'>1</text><text x='142' y='56' font-size='18' textLength='80'>BLINK</text></g></svg>"
+}

@@ -1,0 +1,15 @@
+{
+  "uuid": "152ad75d-7481-4350-a4cc-515255fe380c",
+  "id": "three-way-connector",
+  "name": "Three-way Connector (P3)",
+  "type": "other",
+  "values": [],
+  "size": { "w": 2, "h": 2 },
+  "contacts": [
+    { "x": 0.5, "y": 0.5 },
+    { "x": 1.5, "y": 0.5 },
+    { "x": 0.5, "y": 1.5 }
+  ],
+  "labels": [],
+  "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 200 200\"><g fill='#f2f0dc' stroke='#000' stroke-width='2'><rect x='2' y='2' width='96' height='96'/><rect x='102' y='2' width='96' height='96'/><rect x='2' y='102' width='96' height='96'/></g><path d='M2 98V2H98V14H14V98Z' fill='#ffb800' stroke='#000' stroke-width='2'/><g fill='#e0e0e0' stroke='#000' stroke-width='2'><circle cx='50' cy='50' r='22'/><circle cx='150' cy='50' r='22'/><circle cx='50' cy='150' r='22'/></g><g fill='#e0e0e0' stroke='#000' stroke-width='2'><circle cx='50' cy='50' r='12'/><circle cx='150' cy='50' r='12'/><circle cx='50' cy='150' r='12'/></g><g fill='#9a9a9a' stroke='#000' stroke-width='1.5'><circle cx='50' cy='50' r='5'/><circle cx='150' cy='50' r='5'/><circle cx='50' cy='150' r='5'/></g></svg>"
+}

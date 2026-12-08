@@ -1,0 +1,17 @@
+{
+  "uuid": "f592f307-4091-4301-9228-a1919596e208",
+  "id": "dm-module",
+  "name": "DM Module",
+  "type": "module",
+  "values": [],
+  "size": { "w": 2.42, "h": 1.5 },
+  "contacts": [
+    { "x": 0.18, "y": 1.29 },
+    { "x": 2.18, "y": 1.29 }
+  ],
+  "labels": [
+    { "text": "DM", "x": 1.39, "y": 0.38 },
+    { "text": "+", "x": 1.04, "y": 0.18 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 242 150\"><rect x=\"2\" y=\"8\" width=\"239\" height=\"140\" rx=\"14\" fill=\"#f00\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"23\" y=\"1\" width=\"208\" height=\"68\" fill=\"#ff0\" stroke=\"#000\" stroke-width=\"2\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"79\" cy=\"20\" r=\"12\"/><circle cx=\"79\" cy=\"52\" r=\"12\"/><circle cx=\"18\" cy=\"129\" r=\"12\"/><circle cx=\"218\" cy=\"129\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"79\" cy=\"20\" r=\"5\"/><circle cx=\"79\" cy=\"52\" r=\"5\"/><circle cx=\"18\" cy=\"129\" r=\"5\"/><circle cx=\"218\" cy=\"129\" r=\"5\"/></g><ellipse cx=\"40\" cy=\"40\" rx=\"10\" ry=\"9\" fill=\"#fc0\" stroke=\"#f60\" stroke-width=\"2\"/><path d=\"M104 18h10M109 13v10\" stroke=\"#f00\" stroke-width=\"2\"/><text x=\"139\" y=\"48\" font-family=\"sans-serif\" font-size=\"22\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#f00\">DM</text><circle cx=\"187\" cy=\"38\" r=\"18\" fill=\"#001a5c\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M178 38h18M187 29v18\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"169\" cy=\"26\" r=\"6\" fill=\"#f00\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"203\" cy=\"26\" r=\"6\" fill=\"#1e90ff\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"188\" cy=\"58\" r=\"6\" fill=\"#0c0\" stroke=\"#000\" stroke-width=\"1.5\"/><path d=\"M46 129h20M56 117v24\" stroke=\"#000\" stroke-width=\"4\"/></svg>"
+}

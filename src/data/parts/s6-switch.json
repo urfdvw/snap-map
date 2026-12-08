@@ -1,0 +1,23 @@
+{
+  "uuid": "a3b1c2d4-5e6f-4a7b-8c9d-0e1f2a3b4c07",
+  "id": "s6-switch",
+  "name": "S6 Switch",
+  "type": "switch",
+  "values": [],
+  "size": { "w": 1.47, "h": 2.42 },
+  "contacts": [
+    { "x": 1.19, "y": 0.21 },
+    { "x": 0.21, "y": 1.18 },
+    { "x": 1.25, "y": 1.19 },
+    { "x": 1.18, "y": 2.22 }
+  ],
+  "labels": [
+    { "text": "S6", "x": 0.6, "y": 0.85 },
+    { "text": "A", "x": 1.19, "y": 0.5 },
+    { "text": "B", "x": 0.55, "y": 1.18 },
+    { "text": "C", "x": 1.25, "y": 0.95 },
+    { "text": "D", "x": 1.19, "y": 2.0 },
+    { "text": "SWITCHER", "x": 0.55, "y": 1.7 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 147 242\"><path d=\"M119 3 Q140 3 145 22 V190 Q145 205 135 215 L125 233 Q118 241 105 240 L25 232 Q8 230 4 215 L2 190 L2 160 Q2 140 20 125 L82 40 Q105 3 119 3 Z\" fill=\"#33bb33\" stroke=\"#000\" stroke-width=\"3\"/><g font-family=\"serif\" fill=\"#fff\" text-anchor=\"middle\"><text font-family=\"serif\" fill=\"#fff\" text-anchor=\"middle\" x=\"68\" y=\"92\" font-size=\"32\" font-weight=\"bold\" transform=\"rotate(-30 60 85)\">S6</text><text font-family=\"serif\" fill=\"#fff\" text-anchor=\"middle\" x=\"50\" y=\"170\" font-size=\"13\" transform=\"rotate(40 50 170)\">SWITCHER</text></g><g font-family=\"serif\" fill=\"#000\" text-anchor=\"middle\" font-size=\"24\"><text font-family=\"serif\" fill=\"#000\" text-anchor=\"middle\" font-size=\"24\" x=\"119\" y=\"60\">A</text><text font-family=\"serif\" fill=\"#000\" text-anchor=\"middle\" font-size=\"24\" x=\"54\" y=\"127\">B</text><text font-family=\"serif\" fill=\"#000\" text-anchor=\"middle\" font-size=\"24\" x=\"125\" y=\"105\">C</text><text font-family=\"serif\" fill=\"#000\" text-anchor=\"middle\" font-size=\"24\" x=\"119\" y=\"210\">D</text></g><rect x=\"92\" y=\"96\" width=\"22\" height=\"46\" fill=\"#000\"/><rect x=\"92\" y=\"120\" width=\"22\" height=\"22\" fill=\"#999\" stroke=\"#000\" stroke-width=\"1.5\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"119\" cy=\"21\" r=\"12\"/><circle cx=\"21\" cy=\"118\" r=\"12\"/><circle cx=\"125\" cy=\"119\" r=\"12\"/><circle cx=\"118\" cy=\"222\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"119\" cy=\"21\" r=\"5\"/><circle cx=\"21\" cy=\"118\" r=\"5\"/><circle cx=\"125\" cy=\"119\" r=\"5\"/><circle cx=\"118\" cy=\"222\" r=\"5\"/></g></svg>"
+}

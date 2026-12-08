@@ -1,0 +1,33 @@
+{
+  "uuid": "68290c53-eeb7-4cfa-9be3-6ad1b2e5e45e",
+  "id": "b5-module",
+  "name": "B5 Module",
+  "type": "module",
+  "values": [],
+  "size": {
+    "w": 1.37,
+    "h": 2.38
+  },
+  "contacts": [
+    {
+      "x": 1.2,
+      "y": 0.2
+    },
+    {
+      "x": 1.2,
+      "y": 1.2
+    },
+    {
+      "x": 1.2,
+      "y": 2.2
+    }
+  ],
+  "labels": [
+    {
+      "text": "B5",
+      "x": 0.42,
+      "y": 1.48
+    }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 137 238\"><rect x=\"2\" y=\"2\" width=\"133\" height=\"234\" rx=\"12\" fill=\"#3fbf3f\" stroke=\"#000\" stroke-width=\"3\"/><rect x=\"2\" y=\"2\" width=\"82\" height=\"234\" rx=\"22\" fill=\"#3fbf3f\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"42\" cy=\"48\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"42\" cy=\"48\" r=\"5\" fill=\"#9a9a9a\" stroke=\"#000\"/><path d=\"M42 70L53 76V88L42 94L31 88V76Z\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"10\" y=\"182\" width=\"12\" height=\"32\" fill=\"#333\" stroke=\"#000\"/><rect x=\"11\" y=\"183\" width=\"10\" height=\"14\" fill=\"#ccc\"/><text x=\"42\" y=\"148\" font-family=\"serif\" font-size=\"36\" text-anchor=\"middle\" fill=\"#fff\" >B5</text><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"120\" cy=\"20\" r=\"12\"/><circle cx=\"120\" cy=\"120\" r=\"12\"/><circle cx=\"120\" cy=\"220\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"120\" cy=\"20\" r=\"5\"/><circle cx=\"120\" cy=\"120\" r=\"5\"/><circle cx=\"120\" cy=\"220\" r=\"5\"/></g></svg>"
+}

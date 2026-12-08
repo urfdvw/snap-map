@@ -1,0 +1,11 @@
+{
+  "uuid": "b41f8d03-6e9a-4c25-8d17-f2a5e0c9b633",
+  "id": "slide-switch",
+  "name": "Slide Switch",
+  "type": "switch",
+  "values": [],
+  "size": { "w": 2.38, "h": 0.6 },
+  "contacts": [{ "x": 0.18, "y": 0.3 }, { "x": 2.18, "y": 0.3 }],
+  "labels": [{ "text": "S1", "x": 1.19, "y": 0.4 }, { "text": "SLIDE", "x": 0.6, "y": 0.5 }, { "text": "SWITCH", "x": 1.75, "y": 0.5 }],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 60\"><rect x=\"1\" y=\"1\" width=\"236\" height=\"58\" rx=\"8\" fill=\"#3fc23f\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M18 30 L92 30 L132 10 L142 10 M140 30 L218 30\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2.5\"/><text x=\"119\" y=\"54\" font-family=\"serif\" font-size=\"38\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\">S1</text><text x=\"60\" y=\"56\" font-family=\"serif\" font-size=\"17\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">SLIDE</text><text x=\"182\" y=\"56\" font-family=\"serif\" font-size=\"17\" font-weight=\"bold\" fill=\"#222\" text-anchor=\"middle\">SWITCH</text><circle cx=\"18\" cy=\"30\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"18\" cy=\"30\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"218\" cy=\"30\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"218\" cy=\"30\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/></svg>"
+}

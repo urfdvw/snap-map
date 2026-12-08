@@ -1,0 +1,18 @@
+{
+  "uuid": "482fc2cf-983a-4f0d-a295-da24b51d546e",
+  "id": "b8-power-jack",
+  "name": "Battery / Power Jack B8",
+  "type": "battery",
+  "values": [],
+  "size": { "w": 2.38, "h": 0.61 },
+  "contacts": [
+    { "x": 0.19, "y": 0.3 },
+    { "x": 2.19, "y": 0.3 }
+  ],
+  "labels": [
+    { "text": "B8", "x": 1.95, "y": 0.5 },
+    { "text": "-", "x": 0.55, "y": 0.2 },
+    { "text": "+", "x": 1.85, "y": 0.2 }
+  ],
+  "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 238 61\"><rect x='1.5' y='1.5' width='235' height='58' rx='10' fill='#c9c9c9' stroke='#000' stroke-width='3'/><path d='M19 30H219' stroke='#f00' stroke-width='4'/><g fill='#c9c9c9' stroke='#000' stroke-width='3'><circle cx='124' cy='30' r='22'/><circle cx='124' cy='30' r='14'/><circle cx='124' cy='30' r='7'/></g><g fill='#e0e0e0' stroke='#000' stroke-width='2'><circle cx='19' cy='30' r='12'/><circle cx='219' cy='30' r='12'/></g><g fill='#9a9a9a' stroke='#000' stroke-width='1.5'><circle cx='19' cy='30' r='5'/><circle cx='219' cy='30' r='5'/></g><g fill='#f00' font-family='serif' font-weight='bold'><text x='55' y='28' font-size='44' text-anchor='middle'>−</text><text x='187' y='28' font-size='44' text-anchor='middle'>+</text><text x='170' y='58' font-size='24'>B8</text></g></svg>"
+}

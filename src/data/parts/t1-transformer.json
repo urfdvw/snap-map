@@ -1,0 +1,35 @@
+{
+  "uuid": "5d0e8f3a-9c14-4b7e-a6d2-3f81b7c4e9a5",
+  "id": "t1-transformer",
+  "name": "Transformer T1",
+  "type": "inductor",
+  "values": [],
+  "size": {
+    "w": 2.39,
+    "h": 1.38
+  },
+  "contacts": [
+    {
+      "x": 0.19,
+      "y": 0.19
+    },
+    {
+      "x": 2.19,
+      "y": 0.19
+    },
+    {
+      "x": 0.19,
+      "y": 1.19
+    },
+    {
+      "x": 1.19,
+      "y": 1.19
+    },
+    {
+      "x": 2.19,
+      "y": 1.19
+    }
+  ],
+  "labels": [],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 239 138\"><rect x=\"1\" y=\"1\" width=\"237\" height=\"136\" rx=\"12\" fill=\"#ccffcc\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M19 19 H52 C52 62 94 62 94 28 C94 12 112 12 112 28 C112 62 156 62 156 19 H219\" fill=\"none\" stroke=\"#00e600\" stroke-width=\"7\"/><path d=\"M19 119 C19 119 22 119 24 112 C26 80 60 80 62 112 L68 119 C74 80 108 80 110 112 L119 119 C124 80 164 80 168 112 L172 119 C176 80 208 80 212 112 L219 119\" fill=\"none\" stroke=\"#00e600\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"107\" y=\"53\" width=\"28\" height=\"4\" fill=\"#000\"/><rect x=\"113\" y=\"62\" width=\"10\" height=\"8\" fill=\"#000\"/><rect x=\"118\" y=\"74\" width=\"10\" height=\"3\" fill=\"#000\"/><circle cx=\"19\" cy=\"19\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"19\" cy=\"19\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"219\" cy=\"19\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"219\" cy=\"19\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"19\" cy=\"119\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"19\" cy=\"119\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"119\" cy=\"119\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"119\" cy=\"119\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"219\" cy=\"119\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"219\" cy=\"119\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/></svg>"
+}

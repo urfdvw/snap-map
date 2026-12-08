@@ -1,0 +1,11 @@
+{
+  "uuid": "2a8f4c17-9e63-4d05-b7a2-c1e5d3f80b64",
+  "id": "led-black",
+  "name": "LED Black",
+  "type": "led",
+  "values": [],
+  "size": { "w": 2.38, "h": 0.61 },
+  "contacts": [{ "x": 0.19, "y": 0.31 }, { "x": 2.19, "y": 0.31 }],
+  "labels": [{ "text": "D4", "x": 0.8, "y": 0.13 }, { "text": "+", "x": 0.8, "y": 0.5 }, { "text": "LED", "x": 1.9, "y": 0.5 }],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 61\"><rect x=\"1\" y=\"1\" width=\"236\" height=\"59\" rx=\"14\" fill=\"#111\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M19 31H92M138 31H219\" stroke=\"#fff\" stroke-width=\"3\" fill=\"none\"/><path d=\"M92 12V50L130 31Z\" fill=\"#111\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M132 12V50\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M142 14L152 7M150 18L160 11\" stroke=\"#ccc\" stroke-width=\"2\"/><text x=\"44\" y=\"21\" font-family=\"sans-serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#fff\">D4</text><text x=\"68\" y=\"58\" font-family=\"sans-serif\" font-size=\"28\" font-weight=\"bold\" fill=\"#fff\">+</text><text x=\"152\" y=\"57\" font-family=\"serif\" font-size=\"24\" font-weight=\"bold\" letter-spacing=\"5\" fill=\"#fff\">LED</text><circle cx=\"19\" cy=\"31\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"19\" cy=\"31\" r=\"5\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"219\" cy=\"31\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"219\" cy=\"31\" r=\"5\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1\"/></svg>"
+}

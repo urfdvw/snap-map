@@ -1,0 +1,11 @@
+{
+  "uuid": "e5d60b92-4f17-4a3c-b8e1-7c29a1f30d45",
+  "id": "fuse",
+  "name": "Fuse",
+  "type": "other",
+  "values": [],
+  "size": { "w": 2.38, "h": 0.61 },
+  "contacts": [{ "x": 0.19, "y": 0.31 }, { "x": 2.19, "y": 0.31 }],
+  "labels": [{ "text": "F1", "x": 0.5, "y": 0.5 }, { "text": "FUSE", "x": 1.95, "y": 0.5 }],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 61\"><rect x=\"1\" y=\"1\" width=\"236\" height=\"59\" rx=\"8\" fill=\"#ffff00\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M19 31 L88 31 Q 100 18 120 18 Q 134 18 138 28 Q 144 40 158 40 Q 170 40 178 31 L219 31\" fill=\"none\" stroke=\"#ff0000\" stroke-width=\"2.5\"/><text x=\"46\" y=\"58\" font-family=\"serif\" font-size=\"34\" fill=\"#ff0000\" text-anchor=\"middle\">F1</text><text x=\"196\" y=\"48\" font-family=\"serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ff0000\" text-anchor=\"middle\" letter-spacing=\"2\">FUS</text><text x=\"196\" y=\"59\" font-family=\"serif\" font-size=\"12\" font-weight=\"bold\" fill=\"#ff0000\" text-anchor=\"middle\">E</text><circle cx=\"19\" cy=\"31\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"19\" cy=\"31\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"219\" cy=\"31\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"219\" cy=\"31\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/></svg>"
+}

@@ -1,0 +1,17 @@
+{
+  "uuid": "de214aa5-e814-4573-a9d3-7f3b6c948111",
+  "id": "air-fountain",
+  "name": "Air Fountain Module",
+  "type": "module",
+  "values": [],
+  "size": { "w": 2.46, "h": 2.57 },
+  "contacts": [
+    { "x": 0.22, "y": 2.36 },
+    { "x": 2.22, "y": 2.36 }
+  ],
+  "labels": [
+    { "text": "AIR FOUNTAIN", "x": 1.2, "y": 2.05 },
+    { "text": "+", "x": 1.92, "y": 2.35 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 246 257\"><rect x=\"4\" y=\"3\" width=\"239\" height=\"253\" rx=\"16\" fill=\"#f00\" stroke=\"#000\" stroke-width=\"2.5\"/><rect x=\"11\" y=\"31\" width=\"230\" height=\"101\" fill=\"none\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"1\" y=\"52\" width=\"11\" height=\"57\" fill=\"#f00\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"64\" y=\"50\" width=\"156\" height=\"57\" fill=\"#f00\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"11\" y=\"33\" width=\"53\" height=\"96\" fill=\"#f00\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"66\" y=\"39\" width=\"8\" height=\"12\" fill=\"#f00\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"66\" y=\"112\" width=\"8\" height=\"12\" fill=\"#f00\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"193\" y=\"39\" width=\"8\" height=\"12\" fill=\"#f00\" stroke=\"#000\" stroke-width=\"1.5\"/><rect x=\"193\" y=\"112\" width=\"8\" height=\"12\" fill=\"#f00\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"38\" cy=\"50\" r=\"17\" fill=\"#f00\" stroke=\"#000\" stroke-width=\"1.5\"/><path d=\"M26 50H50M38 38V62\" stroke=\"#000\" stroke-width=\"3\"/><text x=\"118\" y=\"204\" font-family=\"sans-serif\" font-size=\"8\" text-anchor=\"middle\" fill=\"#000\">AIR</text><text x=\"118\" y=\"212\" font-family=\"sans-serif\" font-size=\"8\" text-anchor=\"middle\" fill=\"#000\">FOUNTAIN</text><path d=\"M106 226l9-7 9 7M110 236h12M110 241h6\" fill=\"none\" stroke=\"#000\" stroke-width=\"2.5\"/><path d=\"M192 236h20M202 226v20\" stroke=\"#000\" stroke-width=\"3\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"22\" cy=\"236\" r=\"12\"/><circle cx=\"222\" cy=\"236\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"22\" cy=\"236\" r=\"5\"/><circle cx=\"222\" cy=\"236\" r=\"5\"/></g></svg>"
+}

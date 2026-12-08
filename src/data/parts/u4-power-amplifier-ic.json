@@ -1,0 +1,20 @@
+{
+  "uuid": "0123ceeb-39fc-4807-96de-7aca70ec245e",
+  "id": "u4-power-amplifier-ic",
+  "name": "U4 Power Amplifier IC",
+  "type": "ic",
+  "values": [],
+  "size": { "w": 2.38, "h": 1.35 },
+  "contacts": [
+    { "x": 0.2, "y": 0.2 },
+    { "x": 1.2, "y": 0.2 },
+    { "x": 2.2, "y": 0.2 },
+    { "x": 0.2, "y": 1.2 },
+    { "x": 2.2, "y": 1.2 }
+  ],
+  "labels": [
+    { "text": "POWER AMPLIFIER", "x": 1.19, "y": 0.6 },
+    { "text": "U4", "x": 1.19, "y": 1.0 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 135\"><rect x=\"2\" y=\"2\" width=\"234\" height=\"128\" rx=\"14\" fill=\"#ffff1a\" stroke=\"#000\" stroke-width=\"3\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"20\" cy=\"20\" r=\"12\"/><circle cx=\"120\" cy=\"20\" r=\"12\"/><circle cx=\"220\" cy=\"20\" r=\"12\"/><circle cx=\"20\" cy=\"120\" r=\"12\"/><circle cx=\"220\" cy=\"120\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"20\" cy=\"20\" r=\"5\"/><circle cx=\"120\" cy=\"20\" r=\"5\"/><circle cx=\"220\" cy=\"20\" r=\"5\"/><circle cx=\"20\" cy=\"120\" r=\"5\"/><circle cx=\"220\" cy=\"120\" r=\"5\"/></g><text transform=\"translate(119 72) scale(0.6 1)\" font-family=\"serif\" font-size=\"38\" text-anchor=\"middle\" fill=\"#000\">POWER AMPLIFIER</text><text x=\"119\" y=\"112\" font-family=\"serif\" font-size=\"52\" text-anchor=\"middle\" fill=\"#000\">U4</text></svg>"
+}

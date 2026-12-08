@@ -1,0 +1,19 @@
+{
+  "uuid": "0cde9931-f91c-4711-959e-62b42034c647",
+  "id": "u5-infrared-circuit",
+  "name": "U5 Infrared Circuit",
+  "type": "ic",
+  "values": [],
+  "size": { "w": 1.47, "h": 2.42 },
+  "contacts": [
+    { "x": 0.27, "y": 0.27 },
+    { "x": 0.27, "y": 1.27 },
+    { "x": 1.27, "y": 1.27 },
+    { "x": 0.27, "y": 2.27 }
+  ],
+  "labels": [
+    { "text": "U5", "x": 1.0, "y": 1.2 },
+    { "text": "INTEGRATED CIRCUIT", "x": 0.55, "y": 1.2 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 147 242\"><path d=\"M22,3 Q3,3 3,22 L3,220 Q3,240 22,240 L78,240 Q90,240 94,222 Q100,200 124,172 Q144,150 144,127 Q144,104 124,82 Q100,58 94,32 Q90,3 70,3 Z\" fill=\"#ff1a1a\" stroke=\"#000\" stroke-width=\"3\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"27\" cy=\"27\" r=\"12\"/><circle cx=\"27\" cy=\"127\" r=\"12\"/><circle cx=\"127\" cy=\"127\" r=\"12\"/><circle cx=\"27\" cy=\"227\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"27\" cy=\"27\" r=\"5\"/><circle cx=\"27\" cy=\"127\" r=\"5\"/><circle cx=\"127\" cy=\"127\" r=\"5\"/><circle cx=\"27\" cy=\"227\" r=\"5\"/></g><text transform=\"translate(48 30) rotate(90)\" font-family=\"serif\" font-size=\"26\" fill=\"#fff\" textLength=\"84\" lengthAdjust=\"spacingAndGlyphs\">CIRCUIT</text><text transform=\"translate(86 96) rotate(90)\" font-family=\"serif\" font-size=\"40\" fill=\"#fff\">U5</text><text transform=\"translate(48 140) rotate(90)\" font-family=\"serif\" font-size=\"11\" fill=\"#fff\" textLength=\"80\">INTEGRATED</text></svg>"
+}

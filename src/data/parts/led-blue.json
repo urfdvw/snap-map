@@ -1,0 +1,39 @@
+{
+  "uuid": "380247d6-38ed-4ad3-abca-77988cc57739",
+  "id": "led-blue",
+  "name": "LED Blue",
+  "type": "led",
+  "values": [],
+  "size": {
+    "w": 2.38,
+    "h": 0.61
+  },
+  "contacts": [
+    {
+      "x": 0.19,
+      "y": 0.31
+    },
+    {
+      "x": 2.19,
+      "y": 0.31
+    }
+  ],
+  "labels": [
+    {
+      "text": "D9",
+      "x": 0.6,
+      "y": 0.18
+    },
+    {
+      "text": "+",
+      "x": 0.7,
+      "y": 0.5
+    },
+    {
+      "text": "LED",
+      "x": 1.9,
+      "y": 0.5
+    }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 61\"><rect x=\"2\" y=\"3\" width=\"234\" height=\"54\" rx=\"12\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2.5\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"19\" cy=\"31\" r=\"12\"/><circle cx=\"219\" cy=\"31\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"19\" cy=\"31\" r=\"5\"/><circle cx=\"219\" cy=\"31\" r=\"5\"/></g><path d=\"M19 31H96M140 31H219\" stroke=\"#fff\" stroke-width=\"3\"/><path d=\"M96 8V50L139 29Z\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3.5\"/><path d=\"M140 8V50\" stroke=\"#fff\" stroke-width=\"4\"/><path d=\"M63 50H89M76 38V62\" stroke=\"#fff\" stroke-width=\"3.5\"/><path d=\"M148 22l22-12M157 24l22-12\" stroke=\"#fff\" stroke-width=\"2.5\"/><text x=\"63\" y=\"30\" font-family=\"serif\" font-size=\"30\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\">D9</text><text x=\"192\" y=\"52\" font-family=\"serif\" font-size=\"24\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#fff\" textLength=\"86\">LED</text></svg>"
+}

@@ -1,0 +1,22 @@
+{
+  "uuid": "cfb64505-e0a1-4b23-b29c-0e4324eafe87",
+  "id": "u28-echo-ic",
+  "name": "U28 Echo IC",
+  "type": "ic",
+  "values": [],
+  "size": { "w": 2.49, "h": 2.46 },
+  "contacts": [
+    { "x": 0.23, "y": 0.25 },
+    { "x": 2.23, "y": 0.25 },
+    { "x": 0.23, "y": 1.25 },
+    { "x": 2.23, "y": 1.25 },
+    { "x": 0.23, "y": 2.25 },
+    { "x": 1.23, "y": 2.25 },
+    { "x": 2.23, "y": 2.25 }
+  ],
+  "labels": [
+    { "text": "U28", "x": 1.2, "y": 0.8 },
+    { "text": "ECHO IC", "x": 1.2, "y": 1.6 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 249 246\"><rect x=\"2\" y=\"2\" width=\"245\" height=\"242\" rx=\"14\" fill=\"#44c444\" stroke=\"#000\" stroke-width=\"3\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"23\" cy=\"25\" r=\"12\"/><circle cx=\"223\" cy=\"25\" r=\"12\"/><circle cx=\"23\" cy=\"125\" r=\"12\"/><circle cx=\"223\" cy=\"125\" r=\"12\"/><circle cx=\"23\" cy=\"225\" r=\"12\"/><circle cx=\"123\" cy=\"225\" r=\"12\"/><circle cx=\"223\" cy=\"225\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"23\" cy=\"25\" r=\"5\"/><circle cx=\"223\" cy=\"25\" r=\"5\"/><circle cx=\"23\" cy=\"125\" r=\"5\"/><circle cx=\"223\" cy=\"125\" r=\"5\"/><circle cx=\"23\" cy=\"225\" r=\"5\"/><circle cx=\"123\" cy=\"225\" r=\"5\"/><circle cx=\"223\" cy=\"225\" r=\"5\"/></g><text x=\"124\" y=\"98\" font-family=\"serif\" font-size=\"50\" text-anchor=\"middle\" fill=\"#fff\">U28</text><text x=\"129\" y=\"176\" font-family=\"serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"#fff\">ECHO IC</text></svg>"
+}

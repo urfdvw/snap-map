@@ -1,0 +1,15 @@
+{
+  "uuid": "6dbe022a-2265-478a-9b20-3e1562d4d352",
+  "id": "adjustable-resistor",
+  "name": "Adjustable Resistor",
+  "type": "resistor",
+  "values": [],
+  "size": { "w": 2.42, "h": 1.47 },
+  "contacts": [
+    { "x": 0.21, "y": 0.27 },
+    { "x": 2.21, "y": 0.27 },
+    { "x": 1.21, "y": 1.27 }
+  ],
+  "labels": [],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 242 147\"><path d=\"M30,3 L212,3 Q240,3 240,30 Q240,60 205,88 Q182,106 172,124 Q155,144 121,144 Q88,144 72,124 Q58,104 36,88 Q2,60 2,30 Q2,3 30,3 Z\" fill=\"#3cb54a\" stroke=\"#000\" stroke-width=\"3\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"4\"><path d=\"M21,27 H46 L60,50 L74,10 L90,50 L106,10 L119,36 L132,50 L148,10 L162,50 L172,27 H221\"/><path d=\"M121,127 V52\"/></g><path d=\"M121,36 L111,56 L131,56 Z\" fill=\"#fff\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"21\" cy=\"27\" r=\"12\"/><circle cx=\"221\" cy=\"27\" r=\"12\"/><circle cx=\"121\" cy=\"127\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"21\" cy=\"27\" r=\"5\"/><circle cx=\"221\" cy=\"27\" r=\"5\"/><circle cx=\"121\" cy=\"127\" r=\"5\"/></g></svg>"
+}

@@ -1,0 +1,18 @@
+{
+  "uuid": "1aa59c95-7bb2-4d53-b227-4ba2afefea4e",
+  "id": "rv3-adjustable-resistor",
+  "name": "RV3 Adjustable Resistor 50 ohm",
+  "type": "resistor",
+  "values": ["50 ohm"],
+  "size": { "w": 2.38, "h": 0.6 },
+  "contacts": [
+    { "x": 0.18, "y": 0.32 },
+    { "x": 2.18, "y": 0.32 }
+  ],
+  "labels": [
+    { "text": "RV3", "x": 1.85, "y": 0.2 },
+    { "text": "50 OHM", "x": 0.6, "y": 0.5 },
+    { "text": "RESISTOR", "x": 1.5, "y": 0.52 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 60\"><rect x=\"1\" y=\"1\" width=\"236\" height=\"58\" rx=\"12\" fill=\"#2ec12e\" stroke=\"#000\" stroke-width=\"2.5\"/><path d=\"M18 32H70L80 18L96 48L112 12L128 48L144 18L154 36H190\" fill=\"none\" stroke=\"#fff\" stroke-width=\"5\" stroke-linejoin=\"miter\"/><path d=\"M80 6L150 46L172 46\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\"/><path d=\"M172 40L186 46L172 52Z\" fill=\"#fff\"/><g fill=\"#fff\" font-family=\"serif\"><text x=\"38\" y=\"50\" font-size=\"18\">50</text><text x=\"46\" y=\"58\" font-size=\"16\" textLength=\"34\">OK</text><text x=\"84\" y=\"58\" font-size=\"18\" textLength=\"16\">&#937;</text><text x=\"168\" y=\"20\" font-size=\"16\" text-anchor=\"middle\" textLength=\"28\">RV</text><text x=\"168\" y=\"34\" font-size=\"16\" text-anchor=\"middle\">3</text><text x=\"150\" y=\"57\" font-size=\"10\" textLength=\"58\">RESISTOR</text></g><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"18\" cy=\"32\" r=\"12\"/><circle cx=\"218\" cy=\"32\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"18\" cy=\"32\" r=\"5\"/><circle cx=\"218\" cy=\"32\" r=\"5\"/></g></svg>"
+}

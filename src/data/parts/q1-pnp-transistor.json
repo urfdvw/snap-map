@@ -1,0 +1,38 @@
+{
+  "uuid": "ad6e3f7c-c001-4c81-a7e1-8618637577f5",
+  "id": "q1-pnp-transistor",
+  "name": "Q1 PNP Transistor",
+  "type": "transistor",
+  "values": [],
+  "size": {
+    "w": 1.47,
+    "h": 2.42
+  },
+  "contacts": [
+    {
+      "x": 1.21,
+      "y": 0.22
+    },
+    {
+      "x": 0.21,
+      "y": 1.22
+    },
+    {
+      "x": 1.21,
+      "y": 2.22
+    }
+  ],
+  "labels": [
+    {
+      "text": "Q1",
+      "x": 1.22,
+      "y": 1.62
+    },
+    {
+      "text": "PNP",
+      "x": 1.28,
+      "y": 1.05
+    }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 147 242\"><path d=\"M95,8H135Q146,10 146,30V200Q146,225 125,238H105Q85,238 70,215L12,135Q8,120 18,108L85,15Q90,8 95,8Z\" fill=\"#3cb84a\" stroke=\"#000\" stroke-width=\"3\"/><g stroke=\"#fff\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21,122H84M84,98V146M121,28V62L86,98M121,222V170L88,134\"/></g><path d=\"M84,99L96,88L99,100Z\" fill=\"#fff\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"121\" cy=\"22\" r=\"12\"/><circle cx=\"21\" cy=\"122\" r=\"12\"/><circle cx=\"121\" cy=\"222\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"121\" cy=\"22\" r=\"5\"/><circle cx=\"21\" cy=\"122\" r=\"5\"/><circle cx=\"121\" cy=\"222\" r=\"5\"/></g><text x=\"125\" y=\"100\" font-family=\"serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" >PN</text><text x=\"125\" y=\"115\" font-family=\"serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#fff\" >P</text><text x=\"112\" y=\"162\" font-family=\"serif\" font-size=\"32\" text-anchor=\"middle\" fill=\"#fff\" >Q1</text></svg>"
+}

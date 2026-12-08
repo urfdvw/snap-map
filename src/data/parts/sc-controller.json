@@ -1,0 +1,22 @@
+{
+  "uuid": "cf2e6a37-1574-4c9d-a8b7-9e26653452d2",
+  "id": "sc-controller",
+  "name": "SC Controller",
+  "type": "module",
+  "values": [],
+  "size": { "w": 2.49, "h": 2.46 },
+  "contacts": [
+    { "x": 0.25, "y": 0.25 },
+    { "x": 2.25, "y": 0.25 },
+    { "x": 0.25, "y": 1.25 },
+    { "x": 2.25, "y": 1.25 },
+    { "x": 0.25, "y": 2.25 },
+    { "x": 1.25, "y": 2.25 },
+    { "x": 2.25, "y": 2.25 }
+  ],
+  "labels": [
+    { "text": "U33", "x": 1.2, "y": 0.9 },
+    { "text": "SC CONTROLLER", "x": 1.25, "y": 1.6 }
+  ],
+  "svg": "<svg xmlns='http://www.w3.org/2000/svg' viewBox=\"0 0 249 246\"><rect x='2' y='2' width='245' height='242' rx='16' fill='#08b0f0' stroke='#000' stroke-width='3'/><g fill='none' stroke='#4cb84c' stroke-width='1.5'><rect x='60' y='38' width='130' height='88'/><rect x='4' y='140' width='241' height='70'/></g><g fill='#e0e0e0' stroke='#000' stroke-width='2'><circle cx='25' cy='25' r='12'/><circle cx='225' cy='25' r='12'/><circle cx='25' cy='125' r='12'/><circle cx='225' cy='125' r='12'/><circle cx='25' cy='225' r='12'/><circle cx='125' cy='225' r='12'/><circle cx='225' cy='225' r='12'/></g><g fill='#9a9a9a' stroke='#000' stroke-width='1.5'><circle cx='25' cy='25' r='5'/><circle cx='225' cy='25' r='5'/><circle cx='25' cy='125' r='5'/><circle cx='225' cy='125' r='5'/><circle cx='25' cy='225' r='5'/><circle cx='125' cy='225' r='5'/><circle cx='225' cy='225' r='5'/></g><g fill='#fff' font-family='serif'><text x='125' y='102' font-size='46' text-anchor='middle'>U33</text><text x='125' y='182' font-size='21' text-anchor='middle'>SC CONTROLLER</text></g></svg>"
+}

@@ -1,0 +1,11 @@
+{
+  "uuid": "c60a3f91-7b25-4e8d-9d14-2a5e8b1f60c7",
+  "id": "s5-3-terminal-switch",
+  "name": "S5 3-Terminal Switch",
+  "type": "switch",
+  "values": [],
+  "size": { "w": 2.42, "h": 1.47 },
+  "contacts": [{ "x": 0.22, "y": 0.26 }, { "x": 2.22, "y": 0.26 }, { "x": 1.22, "y": 1.26 }],
+  "labels": [{ "text": "S5", "x": 1.6, "y": 1.0 }, { "text": "A", "x": 1.05, "y": 0.7 }, { "text": "B", "x": 0.7, "y": 0.45 }, { "text": "C", "x": 1.75, "y": 0.45 }],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 242 147\"><path d=\"M14 1H228Q241 1 241 18Q240 46 218 72L172 128Q156 146 134 146H108Q86 146 70 128L24 72Q2 46 1 18Q1 1 14 1Z\" fill=\"#3fc23f\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M22 26H96M138 26H222M122 126V62L154 36\" stroke=\"#fff\" stroke-width=\"3\" fill=\"none\"/><rect x=\"98\" y=\"17\" width=\"40\" height=\"18\" fill=\"#222\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"156\" cy=\"34\" r=\"4\" fill=\"#fff\"/><circle cx=\"105\" cy=\"62\" r=\"4\" fill=\"#fff\"/><text x=\"62\" y=\"52\" font-family=\"serif\" font-size=\"22\" fill=\"#fff\">B</text><text x=\"172\" y=\"52\" font-family=\"serif\" font-size=\"22\" fill=\"#fff\">C</text><text x=\"95\" y=\"78\" font-family=\"serif\" font-size=\"20\" fill=\"#fff\">A</text><text x=\"138\" y=\"108\" font-family=\"serif\" font-size=\"34\" font-weight=\"bold\" fill=\"#fff\">S5</text><circle cx=\"22\" cy=\"26\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"26\" r=\"5\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"222\" cy=\"26\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"222\" cy=\"26\" r=\"5\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"122\" cy=\"126\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"122\" cy=\"126\" r=\"5\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1\"/></svg>"
+}

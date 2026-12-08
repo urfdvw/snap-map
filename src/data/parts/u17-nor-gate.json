@@ -1,0 +1,17 @@
+{
+  "uuid": "a3b1c2d4-5e6f-4a7b-8c9d-0e1f2a3b4c5d",
+  "id": "u17-nor-gate",
+  "name": "U17 NOR Gate",
+  "type": "ic",
+  "values": [],
+  "size": { "w": 2.38, "h": 1.35 },
+  "contacts": [
+    { "x": 0.19, "y": 0.17 },
+    { "x": 2.19, "y": 0.17 },
+    { "x": 0.19, "y": 1.17 },
+    { "x": 1.19, "y": 1.17 },
+    { "x": 2.19, "y": 1.17 }
+  ],
+  "labels": [{ "text": "U17", "x": 1.18, "y": 0.4 }],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 135\"><rect x=\"2\" y=\"2\" width=\"234\" height=\"128\" rx=\"14\" fill=\"#f00\" stroke=\"#000\" stroke-width=\"3\"/><rect x=\"47\" y=\"4\" width=\"145\" height=\"84\" fill=\"none\" stroke=\"#000\" stroke-width=\"2\"/><g fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"><path d=\"M90,16Q118,16 153,39Q118,62 90,62Q104,39 90,16Z\"/><path d=\"M80,29H98M80,53H98M153,39H182\"/></g><text x=\"98\" y=\"48\" font-family=\"sans-serif\" font-size=\"22\" fill=\"#fff\">U17</text><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"19\" cy=\"17\" r=\"12\"/><circle cx=\"219\" cy=\"17\" r=\"12\"/><circle cx=\"19\" cy=\"117\" r=\"12\"/><circle cx=\"119\" cy=\"117\" r=\"12\"/><circle cx=\"219\" cy=\"117\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"19\" cy=\"17\" r=\"5\"/><circle cx=\"219\" cy=\"17\" r=\"5\"/><circle cx=\"19\" cy=\"117\" r=\"5\"/><circle cx=\"119\" cy=\"117\" r=\"5\"/><circle cx=\"219\" cy=\"117\" r=\"5\"/></g></svg>"
+}

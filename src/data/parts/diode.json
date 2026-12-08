@@ -1,0 +1,11 @@
+{
+  "uuid": "91b3d6e8-1f47-4a2c-be09-d84c6a7f2e15",
+  "id": "diode",
+  "name": "Diode",
+  "type": "diode",
+  "values": [],
+  "size": { "w": 2.38, "h": 0.61 },
+  "contacts": [{ "x": 0.19, "y": 0.31 }, { "x": 2.19, "y": 0.31 }],
+  "labels": [{ "text": "D3", "x": 1.6, "y": 0.5 }, { "text": "+", "x": 0.8, "y": 0.17 }],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 61\"><rect x=\"1\" y=\"1\" width=\"236\" height=\"59\" rx=\"14\" fill=\"#ffff00\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M19 31H219\" stroke=\"#e81010\" stroke-width=\"3\" fill=\"none\"/><path d=\"M95 10V52L137 31Z\" fill=\"#e81010\"/><path d=\"M142 10V52\" stroke=\"#e81010\" stroke-width=\"5\"/><path d=\"M72 17H92M82 7V27\" stroke=\"#e81010\" stroke-width=\"4\"/><text x=\"152\" y=\"56\" font-family=\"serif\" font-size=\"30\" fill=\"#000\">D3</text><circle cx=\"19\" cy=\"31\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"19\" cy=\"31\" r=\"5\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"219\" cy=\"31\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"219\" cy=\"31\" r=\"5\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1\"/></svg>"
+}

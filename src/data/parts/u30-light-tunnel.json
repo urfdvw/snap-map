@@ -1,0 +1,20 @@
+{
+  "uuid": "47e0be30-15c0-40ff-b254-490bdef836e5",
+  "id": "u30-light-tunnel",
+  "name": "U30 Light Tunnel",
+  "type": "module",
+  "values": [],
+  "size": { "w": 2.78, "h": 4.02 },
+  "contacts": [
+    { "x": 0.4, "y": 2.8 },
+    { "x": 2.4, "y": 2.8 },
+    { "x": 0.4, "y": 3.8 },
+    { "x": 1.4, "y": 3.8 },
+    { "x": 2.4, "y": 3.8 }
+  ],
+  "labels": [
+    { "text": "U30", "x": 0.7, "y": 3.35 },
+    { "text": "LIGHT TUNNEL", "x": 2.0, "y": 3.35 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 278 402\"><rect x=\"14\" y=\"150\" width=\"250\" height=\"249\" rx=\"14\" fill=\"#ffff00\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"139\" cy=\"137\" r=\"137\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"3\"/><circle cx=\"139\" cy=\"137\" r=\"115\" fill=\"#d9d9d9\" stroke=\"#000\" stroke-width=\"3\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"40\" cy=\"280\" r=\"12\"/><circle cx=\"240\" cy=\"280\" r=\"12\"/><circle cx=\"40\" cy=\"380\" r=\"12\"/><circle cx=\"140\" cy=\"380\" r=\"12\"/><circle cx=\"240\" cy=\"380\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"40\" cy=\"280\" r=\"5\"/><circle cx=\"240\" cy=\"280\" r=\"5\"/><circle cx=\"40\" cy=\"380\" r=\"5\"/><circle cx=\"140\" cy=\"380\" r=\"5\"/><circle cx=\"240\" cy=\"380\" r=\"5\"/></g><text x=\"70\" y=\"350\" font-family=\"sans-serif\" font-size=\"38\" text-anchor=\"middle\" fill=\"#f00\">U30</text><text x=\"200\" y=\"335\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#f00\">LIGHT</text><text x=\"200\" y=\"354\" font-family=\"sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#f00\">TUNNEL</text></svg>"
+}

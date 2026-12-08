@@ -1,0 +1,11 @@
+{
+  "uuid": "7c1e4b52-3a9d-4f6e-8b21-d5a0c9e37f14",
+  "id": "lamp",
+  "name": "Lamp",
+  "type": "lamp",
+  "values": ["2.5V", "4.5V", "6V"],
+  "size": { "w": 2.38, "h": 0.61 },
+  "contacts": [{ "x": 0.2, "y": 0.28 }, { "x": 2.2, "y": 0.28 }],
+  "labels": [{ "text": "L1", "x": 1.19, "y": 0.3 }, { "text": "LAMP", "x": 0.6, "y": 0.5 }],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 61\"><rect x=\"1\" y=\"1\" width=\"236\" height=\"59\" rx=\"5\" fill=\"#c4c4c4\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"20\" y1=\"28\" x2=\"220\" y2=\"28\" stroke=\"#e8211d\" stroke-width=\"3\"/><circle cx=\"119\" cy=\"30\" r=\"24\" fill=\"#bdbdbd\" stroke=\"#e8211d\" stroke-width=\"4\"/><text x=\"119\" y=\"41\" font-family=\"serif\" font-size=\"30\" fill=\"#fff\" text-anchor=\"middle\">L1</text><text x=\"60\" y=\"54\" font-family=\"sans-serif\" font-size=\"9\" fill=\"#222\" text-anchor=\"middle\">LAMP</text><circle cx=\"20\" cy=\"28\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"20\" cy=\"28\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"220\" cy=\"28\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"220\" cy=\"28\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/></svg>"
+}

@@ -1,0 +1,11 @@
+{
+  "uuid": "39e6cab8-bd47-4a25-83f9-5a82bad4e7b6",
+  "id": "solar-cell",
+  "name": "Solar Cell",
+  "type": "battery",
+  "values": [],
+  "size": { "w": 2.08, "h": 2.38 },
+  "contacts": [{ "x": 0.33, "y": 0.19 }, { "x": 0.33, "y": 2.19 }],
+  "labels": [{ "text": "+", "x": 0.33, "y": 0.5 }, { "text": "B7", "x": 0.33, "y": 1.2 }, { "text": "-", "x": 0.33, "y": 1.9 }],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 208 238\"><rect x=\"1\" y=\"1\" width=\"206\" height=\"236\" rx=\"14\" fill=\"#3fc23f\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"64\" y=\"21\" width=\"125\" height=\"200\" fill=\"#00007f\" stroke=\"#000\" stroke-width=\"3\"/><path d=\"M66 26H187M66 31H187M66 36H187M66 41H187M66 46H187M66 51H187M66 56H187M66 61H187M66 66H187M66 71H187M66 76H187M66 81H187M66 86H187M66 91H187M66 96H187M66 101H187M66 106H187M66 111H187M66 116H187M66 121H187M66 126H187M66 131H187M66 136H187M66 141H187M66 146H187M66 151H187M66 156H187M66 161H187M66 166H187M66 171H187M66 176H187M66 181H187M66 186H187M66 191H187M66 196H187M66 201H187M66 206H187M66 211H187M66 216H187\" stroke=\"#fff\" stroke-width=\"1\" stroke-dasharray=\"7 3\"/><text x=\"33\" y=\"72\" font-family=\"sans-serif\" font-size=\"40\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\">+</text><text x=\"33\" y=\"130\" font-family=\"serif\" font-size=\"34\" fill=\"#fff\" text-anchor=\"middle\">B7</text><text x=\"33\" y=\"198\" font-family=\"sans-serif\" font-size=\"40\" font-weight=\"bold\" fill=\"#fff\" text-anchor=\"middle\">-</text><circle cx=\"33\" cy=\"19\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"33\" cy=\"19\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"33\" cy=\"219\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"33\" cy=\"219\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/></svg>"
+}

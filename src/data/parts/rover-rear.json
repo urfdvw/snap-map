@@ -1,0 +1,16 @@
+{
+  "uuid": "5460bd8c-53ad-4c93-8f71-104bd25dec74",
+  "id": "rover-rear",
+  "name": "Rover Rear",
+  "type": "module",
+  "values": [],
+  "size": { "w": 1.18, "h": 2.17 },
+  "contacts": [
+    { "x": 0.26, "y": 0.26 },
+    { "x": 0.26, "y": 1.26 }
+  ],
+  "labels": [
+    { "text": "ROVER REAR", "x": 0.59, "y": 1.07 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 118 217\"><rect x=\"2\" y=\"2\" width=\"114\" height=\"213\" fill=\"#ffff99\" stroke=\"#000\" stroke-width=\"3\"/><g stroke=\"#000\" stroke-width=\"2\"><circle cx=\"26\" cy=\"26\" r=\"19\" fill=\"#ff9900\"/><circle cx=\"91\" cy=\"26\" r=\"19\" fill=\"#c0c0c0\"/><circle cx=\"26\" cy=\"135\" r=\"19\" fill=\"#fff\"/><circle cx=\"91\" cy=\"135\" r=\"19\" fill=\"#ffff00\"/><circle cx=\"26\" cy=\"190\" r=\"19\" fill=\"#33dd33\"/><circle cx=\"91\" cy=\"190\" r=\"19\" fill=\"#800080\"/></g><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"26\" cy=\"26\" r=\"12\"/><circle cx=\"91\" cy=\"26\" r=\"12\"/><circle cx=\"26\" cy=\"80\" r=\"12\"/><circle cx=\"91\" cy=\"80\" r=\"12\"/><circle cx=\"26\" cy=\"135\" r=\"12\"/><circle cx=\"91\" cy=\"135\" r=\"12\"/><circle cx=\"26\" cy=\"190\" r=\"12\"/><circle cx=\"91\" cy=\"190\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"26\" cy=\"26\" r=\"5\"/><circle cx=\"91\" cy=\"26\" r=\"5\"/><circle cx=\"26\" cy=\"80\" r=\"5\"/><circle cx=\"91\" cy=\"80\" r=\"5\"/><circle cx=\"26\" cy=\"135\" r=\"5\"/><circle cx=\"91\" cy=\"135\" r=\"5\"/><circle cx=\"26\" cy=\"190\" r=\"5\"/><circle cx=\"91\" cy=\"190\" r=\"5\"/></g><text x=\"59\" y=\"111\" font-family=\"serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#000\">ROVER REAR</text></svg>"
+}

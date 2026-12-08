@@ -1,0 +1,23 @@
+{
+  "uuid": "f816c7d9-a0b3-4ec5-9fe6-5b7c8d9eaf06",
+  "id": "ic-socket-micro",
+  "name": "Micro IC Socket",
+  "type": "ic",
+  "values": [],
+  "size": { "w": 2.49, "h": 2.44 },
+  "contacts": [
+    { "x": 0.2, "y": 0.2 },
+    { "x": 1.2, "y": 0.2 },
+    { "x": 2.2, "y": 0.2 },
+    { "x": 0.2, "y": 1.2 },
+    { "x": 2.2, "y": 1.2 },
+    { "x": 0.2, "y": 2.2 },
+    { "x": 1.2, "y": 2.2 },
+    { "x": 2.2, "y": 2.2 }
+  ],
+  "labels": [
+    { "text": "U2", "x": 1.85, "y": 0.65 },
+    { "text": "MICRO IC", "x": 1.2, "y": 1.7 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 249 244\"><rect x=\"2\" y=\"2\" width=\"245\" height=\"240\" rx=\"14\" fill=\"#ffff80\" stroke=\"#000\" stroke-width=\"3\"/><ellipse cx=\"180\" cy=\"68\" rx=\"21\" ry=\"27\" fill=\"none\" stroke=\"#f00\" stroke-width=\"2\"/><g font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\"><text x=\"180\" y=\"66\" font-size=\"12\" fill=\"#f00\">U2</text><text x=\"180\" y=\"82\" font-size=\"12\" fill=\"#f00\">1</text><text x=\"44\" y=\"44\" font-size=\"10\" fill=\"#808\">S-</text><text x=\"44\" y=\"54\" font-size=\"10\" fill=\"#808\">In</text><text x=\"120\" y=\"50\" font-size=\"18\" fill=\"#00c\">+</text><text x=\"215\" y=\"44\" font-size=\"10\" fill=\"#f00\">S+</text><text x=\"205\" y=\"114\" font-size=\"10\" fill=\"#808\">S-</text><text x=\"205\" y=\"124\" font-size=\"10\" fill=\"#808\">Out</text><text x=\"46\" y=\"132\" font-size=\"15\" fill=\"#808\">4</text><text x=\"205\" y=\"135\" font-size=\"15\" fill=\"#808\">0</text><text x=\"46\" y=\"215\" font-size=\"15\" fill=\"#808\">3</text><text x=\"125\" y=\"208\" font-size=\"15\" fill=\"#808\">2</text><text x=\"213\" y=\"208\" font-size=\"15\" fill=\"#808\">1</text><text x=\"125\" y=\"168\" font-size=\"7\" fill=\"#f00\">MICRO IC</text></g><rect x=\"92\" y=\"92\" width=\"68\" height=\"73\" fill=\"#000\" stroke=\"#f00\" stroke-width=\"3\"/><path d=\"M116 92A10 10 0 0 0 136 92\" fill=\"#ffff80\" stroke=\"#f00\" stroke-width=\"3\"/><g fill=\"#ccc\" stroke=\"#666\"><rect x=\"97\" y=\"108\" width=\"9\" height=\"7\"/><rect x=\"97\" y=\"123\" width=\"9\" height=\"7\"/><rect x=\"97\" y=\"138\" width=\"9\" height=\"7\"/><rect x=\"97\" y=\"151\" width=\"9\" height=\"7\"/><rect x=\"146\" y=\"108\" width=\"9\" height=\"7\"/><rect x=\"146\" y=\"123\" width=\"9\" height=\"7\"/><rect x=\"146\" y=\"138\" width=\"9\" height=\"7\"/><rect x=\"146\" y=\"151\" width=\"9\" height=\"7\"/></g><circle cx=\"80\" cy=\"90\" r=\"5\" fill=\"#f00\" stroke=\"#555\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"20\" cy=\"20\" r=\"12\"/><circle cx=\"120\" cy=\"20\" r=\"12\"/><circle cx=\"220\" cy=\"20\" r=\"12\"/><circle cx=\"20\" cy=\"120\" r=\"12\"/><circle cx=\"220\" cy=\"120\" r=\"12\"/><circle cx=\"20\" cy=\"220\" r=\"12\"/><circle cx=\"120\" cy=\"220\" r=\"12\"/><circle cx=\"220\" cy=\"220\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"20\" cy=\"20\" r=\"5\"/><circle cx=\"120\" cy=\"20\" r=\"5\"/><circle cx=\"220\" cy=\"20\" r=\"5\"/><circle cx=\"20\" cy=\"120\" r=\"5\"/><circle cx=\"220\" cy=\"120\" r=\"5\"/><circle cx=\"20\" cy=\"220\" r=\"5\"/><circle cx=\"120\" cy=\"220\" r=\"5\"/><circle cx=\"220\" cy=\"220\" r=\"5\"/></g></svg>"
+}

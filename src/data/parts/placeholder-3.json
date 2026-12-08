@@ -1,0 +1,17 @@
+{
+  "uuid": "44b2b676-bdf4-4d7c-97d9-1b35f23633c1",
+  "id": "placeholder-3",
+  "name": "Placeholder 3-Contact",
+  "type": "other",
+  "values": [],
+  "size": { "w": 2.42, "h": 1.47 },
+  "contacts": [
+    { "x": 1.23, "y": 0.21 },
+    { "x": 0.23, "y": 1.21 },
+    { "x": 2.23, "y": 1.21 }
+  ],
+  "labels": [
+    { "text": "?Q", "x": 1.55, "y": 0.45 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 242 147\"><path d=\"M105 4 Q125 -1 140 6 Q165 18 185 40 Q200 60 212 66 Q235 80 240 105 Q242 125 230 135 Q220 143 205 142 L100 142 Q85 142 70 143 L30 143 Q10 144 4 130 Q0 112 10 98 Q25 80 48 66 Q65 58 80 36 Q90 14 105 4 Z\" fill=\"#ffff00\" stroke=\"#000\" stroke-width=\"3\"/><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"125\" cy=\"70\" r=\"9\"/><circle cx=\"95\" cy=\"106\" r=\"9\"/><circle cx=\"160\" cy=\"106\" r=\"9\"/></g><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"123\" cy=\"21\" r=\"12\"/><circle cx=\"23\" cy=\"121\" r=\"12\"/><circle cx=\"223\" cy=\"121\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"123\" cy=\"21\" r=\"5\"/><circle cx=\"23\" cy=\"121\" r=\"5\"/><circle cx=\"223\" cy=\"121\" r=\"5\"/></g><text x=\"150\" y=\"62\" font-family=\"serif\" font-size=\"26\" font-weight=\"bold\" fill=\"#f00\">?Q</text></svg>"
+}

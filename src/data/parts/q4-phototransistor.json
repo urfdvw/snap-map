@@ -1,0 +1,18 @@
+{
+  "uuid": "2422d49c-bd77-4892-84a9-7ec24cc0bb38",
+  "id": "q4-phototransistor",
+  "name": "Q4 Phototransistor",
+  "type": "transistor",
+  "values": [],
+  "size": { "w": 2.38, "h": 0.61 },
+  "contacts": [
+    { "x": 0.19, "y": 0.31 },
+    { "x": 2.18, "y": 0.31 }
+  ],
+  "labels": [
+    { "text": "+", "x": 0.7, "y": 0.15 },
+    { "text": "PHOTOTRANSISTOR", "x": 1.4, "y": 0.2 },
+    { "text": "Q4", "x": 1.85, "y": 0.5 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 61\"><rect x=\"1\" y=\"1\" width=\"236\" height=\"59\" rx=\"16\" fill=\"#000\" stroke=\"#000\" stroke-width=\"2\"/><g stroke=\"#ffee00\" stroke-width=\"4\" fill=\"none\"><path d=\"M19 31H88L100 50H126L146 31H219\"/></g><g stroke=\"#ffee00\" stroke-width=\"2.5\"><path d=\"M46 56L60 45M58 58L72 47\"/></g><g fill=\"#ffee00\"><path d=\"M60 45l-8 1 5 5zM72 47l-8 1 5 5z\"/></g><text x=\"60\" y=\"27\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"26\" text-anchor=\"middle\" fill=\"#ffee00\">+</text><text x=\"140\" y=\"11\" font-family=\"sans-serif\" font-size=\"9\" text-anchor=\"middle\" fill=\"#ffee00\">PHOTOTR</text><text x=\"140\" y=\"21\" font-family=\"sans-serif\" font-size=\"9\" text-anchor=\"middle\" fill=\"#ffee00\">ANSISTOR</text><text x=\"198\" y=\"57\" font-family=\"sans-serif\" font-weight=\"bold\" font-size=\"28\" text-anchor=\"middle\" fill=\"#ffee00\">Q4</text><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"19\" cy=\"31\" r=\"12\"/><circle cx=\"218\" cy=\"31\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"19\" cy=\"31\" r=\"5\"/><circle cx=\"218\" cy=\"31\" r=\"5\"/></g></svg>"
+}

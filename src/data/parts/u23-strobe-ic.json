@@ -1,0 +1,20 @@
+{
+  "uuid": "7cf5a572-4ab2-4a0f-bb32-b68fc222b9eb",
+  "id": "u23-strobe-ic",
+  "name": "U23 Strobe IC",
+  "type": "ic",
+  "values": [],
+  "size": { "w": 2.38, "h": 1.35 },
+  "contacts": [
+    { "x": 0.2, "y": 0.19 },
+    { "x": 1.19, "y": 0.19 },
+    { "x": 2.19, "y": 0.19 },
+    { "x": 0.19, "y": 1.17 },
+    { "x": 2.19, "y": 1.18 }
+  ],
+  "labels": [
+    { "text": "U23", "x": 1.19, "y": 0.7 },
+    { "text": "STROBE IC", "x": 1.19, "y": 1.1 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 135\"><rect x=\"2\" y=\"2\" width=\"234\" height=\"131\" rx=\"12\" fill=\"#ff0000\" stroke=\"#000\" stroke-width=\"3\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"20\" cy=\"19\" r=\"12\"/><circle cx=\"119\" cy=\"19\" r=\"12\"/><circle cx=\"219\" cy=\"19\" r=\"12\"/><circle cx=\"19\" cy=\"117\" r=\"12\"/><circle cx=\"219\" cy=\"118\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"20\" cy=\"19\" r=\"5\"/><circle cx=\"119\" cy=\"19\" r=\"5\"/><circle cx=\"219\" cy=\"19\" r=\"5\"/><circle cx=\"19\" cy=\"117\" r=\"5\"/><circle cx=\"219\" cy=\"118\" r=\"5\"/></g><text x=\"124\" y=\"82\" font-family=\"serif\" font-size=\"54\" text-anchor=\"middle\" fill=\"#fff\" textLength=\"76\" lengthAdjust=\"spacingAndGlyphs\">U23</text><text x=\"117\" y=\"126\" font-family=\"serif\" font-size=\"30\" text-anchor=\"middle\" fill=\"#fff\" textLength=\"150\" lengthAdjust=\"spacingAndGlyphs\">STROBE IC</text></svg>"
+}

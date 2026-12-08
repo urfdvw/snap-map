@@ -1,0 +1,41 @@
+{
+  "uuid": "02504383-dc7c-4635-9580-bd6373760b05",
+  "id": "wire-5",
+  "name": "Snap Wire 5",
+  "type": "wire",
+  "values": [],
+  "size": {
+    "w": 4.42,
+    "h": 0.45
+  },
+  "contacts": [
+    {
+      "x": 0.23,
+      "y": 0.23
+    },
+    {
+      "x": 1.23,
+      "y": 0.23
+    },
+    {
+      "x": 2.23,
+      "y": 0.23
+    },
+    {
+      "x": 3.23,
+      "y": 0.23
+    },
+    {
+      "x": 4.23,
+      "y": 0.23
+    }
+  ],
+  "labels": [
+    {
+      "text": "5",
+      "x": 1.8,
+      "y": 0.23
+    }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 442 45\"><rect x=\"23\" y=\"9\" width=\"400\" height=\"28\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"23\" cy=\"23\" r=\"21\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"423\" cy=\"23\" r=\"21\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><rect x=\"23\" y=\"10\" width=\"400\" height=\"26\" fill=\"#0000ff\"/><circle cx=\"123\" cy=\"23\" r=\"21\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"223\" cy=\"23\" r=\"21\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"323\" cy=\"23\" r=\"21\" fill=\"#0000ff\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"23\" cy=\"23\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"23\" cy=\"23\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"123\" cy=\"23\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"123\" cy=\"23\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"223\" cy=\"23\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"223\" cy=\"23\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"323\" cy=\"23\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"323\" cy=\"23\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><circle cx=\"423\" cy=\"23\" r=\"11\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"423\" cy=\"23\" r=\"5\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"1.5\"/><text x=\"180\" y=\"30\" font-family=\"sans-serif\" font-size=\"20\" fill=\"#fff\" text-anchor=\"middle\">5</text></svg>"
+}

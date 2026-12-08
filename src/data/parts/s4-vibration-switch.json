@@ -1,0 +1,11 @@
+{
+  "uuid": "5d0c7e2a-b816-4937-8af4-e3169c0d7b28",
+  "id": "s4-vibration-switch",
+  "name": "S4 Vibration Switch",
+  "type": "switch",
+  "values": [],
+  "size": { "w": 2.38, "h": 0.61 },
+  "contacts": [{ "x": 0.19, "y": 0.31 }, { "x": 2.19, "y": 0.31 }],
+  "labels": [{ "text": "S4", "x": 0.5, "y": 0.4 }, { "text": "VIBRATION", "x": 1.2, "y": 0.35 }, { "text": "SWITCH", "x": 1.2, "y": 0.52 }],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 238 61\"><rect x=\"1\" y=\"1\" width=\"236\" height=\"59\" rx=\"14\" fill=\"#3fc23f\" stroke=\"#000\" stroke-width=\"2\"/><path d=\"M19 31H95M152 31H219\" stroke=\"#fff\" stroke-width=\"3\" fill=\"none\"/><path d=\"M95 31c0-14 8-14 8 0s8 14 8 0 8-14 8 0 8 14 8 0 8-14 8 0\" stroke=\"#fff\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"158\" cy=\"31\" r=\"6\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"42\" y=\"42\" font-family=\"serif\" font-size=\"24\" font-weight=\"bold\" fill=\"#000\">S4</text><text x=\"98\" y=\"49\" font-family=\"serif\" font-size=\"9\" fill=\"#fff\">VIBRATION</text><text x=\"112\" y=\"58\" font-family=\"serif\" font-size=\"9\" fill=\"#fff\">SWITCH</text><circle cx=\"19\" cy=\"31\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"19\" cy=\"31\" r=\"5\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1\"/><circle cx=\"219\" cy=\"31\" r=\"12\" fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"/><circle cx=\"219\" cy=\"31\" r=\"5\" fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1\"/></svg>"
+}

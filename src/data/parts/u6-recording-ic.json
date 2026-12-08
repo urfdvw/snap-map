@@ -1,0 +1,22 @@
+{
+  "uuid": "a2f4b7b0-7e58-4c2e-8c9e-98dfa0db53bb",
+  "id": "u6-recording-ic",
+  "name": "U6 Recording IC",
+  "type": "ic",
+  "values": [],
+  "size": { "w": 2.49, "h": 2.46 },
+  "contacts": [
+    { "x": 0.25, "y": 0.25 },
+    { "x": 2.25, "y": 0.25 },
+    { "x": 0.25, "y": 1.25 },
+    { "x": 2.25, "y": 1.25 },
+    { "x": 0.25, "y": 2.25 },
+    { "x": 1.25, "y": 2.25 },
+    { "x": 2.25, "y": 2.25 }
+  ],
+  "labels": [
+    { "text": "U6", "x": 1.25, "y": 0.9 },
+    { "text": "RECORDING IC", "x": 1.25, "y": 1.7 }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 249 246\"><rect x=\"2\" y=\"2\" width=\"245\" height=\"242\" rx=\"18\" fill=\"#c8c8c8\" stroke=\"#000\" stroke-width=\"3\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"25\" cy=\"25\" r=\"12\"/><circle cx=\"225\" cy=\"25\" r=\"12\"/><circle cx=\"25\" cy=\"125\" r=\"12\"/><circle cx=\"225\" cy=\"125\" r=\"12\"/><circle cx=\"25\" cy=\"225\" r=\"12\"/><circle cx=\"125\" cy=\"225\" r=\"12\"/><circle cx=\"225\" cy=\"225\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"25\" cy=\"25\" r=\"5\"/><circle cx=\"225\" cy=\"25\" r=\"5\"/><circle cx=\"25\" cy=\"125\" r=\"5\"/><circle cx=\"225\" cy=\"125\" r=\"5\"/><circle cx=\"25\" cy=\"225\" r=\"5\"/><circle cx=\"125\" cy=\"225\" r=\"5\"/><circle cx=\"225\" cy=\"225\" r=\"5\"/></g><text x=\"125\" y=\"108\" font-family=\"serif\" font-size=\"60\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#e00\">U6</text><text x=\"125\" y=\"170\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#000\" textLength=\"110\" lengthAdjust=\"spacingAndGlyphs\">RECORDING</text><text x=\"125\" y=\"186\" font-family=\"sans-serif\" font-size=\"15\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#000\">IC</text></svg>"
+}

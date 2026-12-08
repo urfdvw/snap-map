@@ -1,0 +1,39 @@
+{
+  "uuid": "67e339dc-1786-453d-b159-4badf80aa126",
+  "id": "led-yellow-rev",
+  "name": "LED Yellow (reversed)",
+  "type": "led",
+  "values": [],
+  "size": {
+    "w": 2.4,
+    "h": 0.61
+  },
+  "contacts": [
+    {
+      "x": 0.19,
+      "y": 0.31
+    },
+    {
+      "x": 2.19,
+      "y": 0.31
+    }
+  ],
+  "labels": [
+    {
+      "text": "D10",
+      "x": 0.7,
+      "y": 0.15
+    },
+    {
+      "text": "YELLOW",
+      "x": 0.75,
+      "y": 0.5
+    },
+    {
+      "text": "LED",
+      "x": 1.95,
+      "y": 0.5
+    }
+  ],
+  "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 240 61\"><rect x=\"2\" y=\"3\" width=\"236\" height=\"54\" rx=\"12\" fill=\"#ff0\" stroke=\"#000\" stroke-width=\"2.5\"/><g fill=\"#e0e0e0\" stroke=\"#000\" stroke-width=\"2\"><circle cx=\"19\" cy=\"31\" r=\"12\"/><circle cx=\"219\" cy=\"31\" r=\"12\"/></g><g fill=\"#9a9a9a\" stroke=\"#000\" stroke-width=\"1.5\"><circle cx=\"19\" cy=\"31\" r=\"5\"/><circle cx=\"219\" cy=\"31\" r=\"5\"/></g><path d=\"M36 14h14M43 8v12\" stroke=\"#f00\" stroke-width=\"2.5\"/><text x=\"76\" y=\"15\" font-family=\"serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#f00\">D10</text><path d=\"M19 31H102M124 16H140V45H144M118 45H100V31\" fill=\"none\" stroke=\"#f00\" stroke-width=\"1.5\"/><path d=\"M102 5V28L124 16ZM124 5V28M144 33V57L120 45ZM118 33V57\" fill=\"none\" stroke=\"#f00\" stroke-width=\"2\"/><path d=\"M132 14l12-8M140 18l12-8\" stroke=\"#f00\" stroke-width=\"2\"/><text x=\"50\" y=\"52\" font-family=\"serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#f00\">YELLOW</text><text x=\"196\" y=\"56\" font-family=\"serif\" font-size=\"28\" font-weight=\"bold\" text-anchor=\"middle\" fill=\"#f00\" textLength=\"84\">LED</text></svg>"
+}
