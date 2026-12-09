@@ -2,7 +2,7 @@
   "uuid": "0123ceeb-39fc-4807-96de-7aca70ec245e",
   "id": "u4-power-amplifier-ic",
   "name": "U4 Power Amplifier IC",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": { "w": 2.38, "h": 1.35 },
   "contacts": [

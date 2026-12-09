@@ -2,7 +2,7 @@
   "uuid": "7cf5a572-4ab2-4a0f-bb32-b68fc222b9eb",
   "id": "u23-strobe-ic",
   "name": "U23 Strobe IC",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": { "w": 2.38, "h": 1.35 },
   "contacts": [

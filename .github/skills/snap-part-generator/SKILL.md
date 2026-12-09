@@ -17,7 +17,7 @@ Produces one JSON file per part: `src/data/parts/<id>.json`. Parts are component
   "uuid": "random UUID v4 (generate once, never change)",
   "id": "kebab-case slug, equals the file name, e.g. lamp-2-5v",
   "name": "Human readable name, e.g. Lamp 2.5V",
-  "type": "wire|resistor|capacitor|inductor|lamp|led|diode|transistor|switch|battery|motor|speaker|sensor|ic|module|meter|other",
+  "type": "wire|resistor|capacitor|inductor|light|semiconductor|switch|battery|motor|speaker|sensor|module|meter|other",
   "values": ["deduplicated supported values, [] if none"],
   "size": { "w": 2.41, "h": 0.6 },
   "contacts": [{ "x": 0.2, "y": 0.3 }],
@@ -52,7 +52,7 @@ Several designators (R1..R5, L1/L2/L4) become ONE part with several `values`. Us
 - Pixel to svg conversion for a reference png: `svg = (px - 5.6) / 1.04` (or wrap the art in `translate(-5.6,-5.6) scale(0.9615)` and copy pixel coordinates). Tall crops can differ slightly; the manifest is the better source for stud spacing.
 - `snapsPt` may be empty or may include studs of a neighbouring fragment in the crop (and decorative studs): trust the image. Decorative studs that are not on the grid are drawn but are NOT contacts. Ignore neighbouring fragments at crop edges.
 - Studs: radius about 12, fill `#e0e0e0`, black outline. Draw studs after the body.
-- `type` choices when unsure: transformer/coil `inductor`; fuse, jack, whistle chip, buzzer `other`; solar cell `battery`; SCR `transistor`; multi-snap boards `module`.
+- `type` choices when unsure: transformer/coil `inductor`; fuse, jack, whistle chip, buzzer `other`; solar cell `battery`; diode, transistor and SCR `semiconductor`; lamp and LED `light`; multi-snap boards `module`; every U-numbered part (U1, U7, U24…) and any IC or IC socket is `module` (there is no `ic` type).
 - Unreadable label: use a plausible id/name and flag it in the report.
 - Unit rounding: offsets like 1.99/2.21 become whole units relative to contact 0 (e.g. 0.2, 2.2).
 

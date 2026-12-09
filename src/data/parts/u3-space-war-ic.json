@@ -2,7 +2,7 @@
   "uuid": "e6a94665-1a47-4bd4-ad68-4893ca6c4cc6",
   "id": "u3-space-war-ic",
   "name": "U3 Space War IC",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": {
     "w": 2.38,

@@ -2,7 +2,7 @@
   "uuid": "2422d49c-bd77-4892-84a9-7ec24cc0bb38",
   "id": "q4-phototransistor",
   "name": "Q4 Phototransistor",
-  "type": "transistor",
+  "type": "semiconductor",
   "values": [],
   "size": { "w": 2.38, "h": 0.61 },
   "contacts": [

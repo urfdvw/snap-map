@@ -2,7 +2,7 @@
   "uuid": "67e339dc-1786-453d-b159-4badf80aa126",
   "id": "led-yellow-rev",
   "name": "LED Yellow (reversed)",
-  "type": "led",
+  "type": "light",
   "values": [],
   "size": {
     "w": 2.4,

@@ -2,7 +2,7 @@
   "uuid": "bb0fe9d0-6d90-4883-842d-4266c922bf74",
   "id": "d8-led-color",
   "name": "D8 LED Color",
-  "type": "led",
+  "type": "light",
   "values": [],
   "size": { "w": 2.38, "h": 0.61 },
   "contacts": [

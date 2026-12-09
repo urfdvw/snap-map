@@ -2,7 +2,7 @@
   "uuid": "a143c3b1-887a-47c3-a384-fcfc6e5546d8",
   "id": "q3-scr",
   "name": "Q3 SCR",
-  "type": "transistor",
+  "type": "semiconductor",
   "values": [],
   "size": {
     "w": 1.47,

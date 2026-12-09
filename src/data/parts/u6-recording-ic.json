@@ -2,7 +2,7 @@
   "uuid": "a2f4b7b0-7e58-4c2e-8c9e-98dfa0db53bb",
   "id": "u6-recording-ic",
   "name": "U6 Recording IC",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": { "w": 2.49, "h": 2.46 },
   "contacts": [

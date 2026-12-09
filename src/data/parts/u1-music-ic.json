@@ -2,7 +2,7 @@
   "uuid": "7c1e5b0a-3f42-4d8e-9a67-2b8d4f10c9e3",
   "id": "u1-music-ic",
   "name": "U1 Music IC",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": { "w": 2.38, "h": 1.35 },
   "contacts": [

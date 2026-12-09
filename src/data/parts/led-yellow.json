@@ -2,7 +2,7 @@
   "uuid": "e4d19b73-6a20-4f8c-8c35-0b7a92e1d5f6",
   "id": "led-yellow",
   "name": "LED Yellow",
-  "type": "led",
+  "type": "light",
   "values": [],
   "size": { "w": 2.38, "h": 0.61 },
   "contacts": [{ "x": 0.19, "y": 0.31 }, { "x": 2.19, "y": 0.31 }],

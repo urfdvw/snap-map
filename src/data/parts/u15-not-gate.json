@@ -2,7 +2,7 @@
   "uuid": "a3b1c2d4-5e6f-4a7b-8c9d-0e1f2a3b4c08",
   "id": "u15-not-gate",
   "name": "U15 NOT Gate",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": { "w": 2.38, "h": 1.35 },
   "contacts": [

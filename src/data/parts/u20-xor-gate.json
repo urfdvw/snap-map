@@ -2,7 +2,7 @@
   "uuid": "b4c2d3e5-6f70-4b8c-9dae-1f2a3b4c5d6e",
   "id": "u20-xor-gate",
   "name": "U20 XOR Gate",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": { "w": 2.38, "h": 1.35 },
   "contacts": [

@@ -2,7 +2,7 @@
   "uuid": "0927d8ea-b1c4-4fd6-8af7-6c8d9eafb017",
   "id": "u24-infrared",
   "name": "U24 Infrared",
-  "type": "sensor",
+  "type": "module",
   "values": [],
   "size": { "w": 1.47, "h": 2.42 },
   "contacts": [

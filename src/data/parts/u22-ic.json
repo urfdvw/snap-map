@@ -2,7 +2,7 @@
   "uuid": "1a38e9fb-c2d5-40e7-9b08-7d9eafb0c128",
   "id": "u22-ic",
   "name": "U22 IC",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": { "w": 2.46, "h": 2.49 },
   "contacts": [

@@ -2,7 +2,7 @@
   "uuid": "380247d6-38ed-4ad3-abca-77988cc57739",
   "id": "led-blue",
   "name": "LED Blue",
-  "type": "led",
+  "type": "light",
   "values": [],
   "size": {
     "w": 2.38,

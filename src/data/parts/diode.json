@@ -2,7 +2,7 @@
   "uuid": "91b3d6e8-1f47-4a2c-be09-d84c6a7f2e15",
   "id": "diode",
   "name": "Diode",
-  "type": "diode",
+  "type": "semiconductor",
   "values": [],
   "size": { "w": 2.38, "h": 0.61 },
   "contacts": [{ "x": 0.19, "y": 0.31 }, { "x": 2.19, "y": 0.31 }],

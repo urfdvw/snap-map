@@ -2,7 +2,7 @@
   "uuid": "9d2e5a77-1c3b-4e08-a6f4-0b8d73c15e92",
   "id": "led-green",
   "name": "LED Green",
-  "type": "led",
+  "type": "light",
   "values": [],
   "size": { "w": 2.38, "h": 0.61 },
   "contacts": [{ "x": 0.19, "y": 0.31 }, { "x": 2.19, "y": 0.31 }],

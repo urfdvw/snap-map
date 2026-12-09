@@ -2,7 +2,7 @@
   "uuid": "3f0b6c1e-8a42-4d57-9b1e-61a7c2d4e801",
   "id": "led-red",
   "name": "LED Red",
-  "type": "led",
+  "type": "light",
   "values": [],
   "size": { "w": 2.38, "h": 0.61 },
   "contacts": [{ "x": 0.19, "y": 0.31 }, { "x": 2.19, "y": 0.31 }],

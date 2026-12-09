@@ -2,7 +2,7 @@
   "uuid": "0cde9931-f91c-4711-959e-62b42034c647",
   "id": "u5-infrared-circuit",
   "name": "U5 Infrared Circuit",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": { "w": 1.47, "h": 2.42 },
   "contacts": [

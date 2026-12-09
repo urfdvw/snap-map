@@ -2,7 +2,7 @@
   "uuid": "1a28d94b-c5d6-4be2-9d04-7f8091a2b3c4",
   "id": "d6-led-white",
   "name": "D6 LED White",
-  "type": "led",
+  "type": "light",
   "values": [],
   "size": { "w": 2.38, "h": 0.61 },
   "contacts": [

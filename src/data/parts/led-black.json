@@ -2,7 +2,7 @@
   "uuid": "2a8f4c17-9e63-4d05-b7a2-c1e5d3f80b64",
   "id": "led-black",
   "name": "LED Black",
-  "type": "led",
+  "type": "light",
   "values": [],
   "size": { "w": 2.38, "h": 0.61 },
   "contacts": [{ "x": 0.19, "y": 0.31 }, { "x": 2.19, "y": 0.31 }],

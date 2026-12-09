@@ -2,7 +2,7 @@
   "uuid": "d9c11994-9c72-493b-b6d8-dd3ee3f07049",
   "id": "motion-detector",
   "name": "U7 Motion Detector",
-  "type": "sensor",
+  "type": "module",
   "values": [],
   "size": {
     "w": 2.39,

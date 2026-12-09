@@ -2,7 +2,7 @@
   "uuid": "b4d2e3f5-6c7f-4a81-9ba2-1d3e4f5a6b72",
   "id": "u16-and-gate",
   "name": "U16 AND Gate",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": { "w": 2.38, "h": 1.35 },
   "contacts": [

@@ -2,7 +2,7 @@
   "uuid": "c5e3f4a6-7d80-4b92-8cb3-2e4f5a6b7c83",
   "id": "u19-or-gate",
   "name": "U19 OR Gate",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": { "w": 2.38, "h": 1.35 },
   "contacts": [

@@ -2,7 +2,7 @@
   "uuid": "5dcc2073-96fa-4da9-aaec-d8bfc5681a01",
   "id": "u2-alarm-ic",
   "name": "U2 Alarm IC",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": {
     "w": 2.38,

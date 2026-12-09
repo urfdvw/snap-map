@@ -2,7 +2,7 @@
   "uuid": "ad6e3f7c-c001-4c81-a7e1-8618637577f5",
   "id": "q1-pnp-transistor",
   "name": "Q1 PNP Transistor",
-  "type": "transistor",
+  "type": "semiconductor",
   "values": [],
   "size": {
     "w": 1.47,

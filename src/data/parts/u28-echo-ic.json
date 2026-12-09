@@ -2,7 +2,7 @@
   "uuid": "cfb64505-e0a1-4b23-b29c-0e4324eafe87",
   "id": "u28-echo-ic",
   "name": "U28 Echo IC",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": { "w": 2.49, "h": 2.46 },
   "contacts": [

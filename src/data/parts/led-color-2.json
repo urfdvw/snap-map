@@ -2,7 +2,7 @@
   "uuid": "047c2edc-a98e-44e8-96aa-c69a38373b21",
   "id": "led-color-2",
   "name": "LED Color 2",
-  "type": "led",
+  "type": "light",
   "values": [],
   "size": { "w": 2.38, "h": 0.61 },
   "contacts": [

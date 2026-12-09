@@ -2,7 +2,7 @@
   "uuid": "8d0efd71-3943-40fa-b86c-608cc421e213",
   "id": "melody-ic",
   "name": "Melody IC",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": { "w": 2.38, "h": 0.76 },
   "contacts": [

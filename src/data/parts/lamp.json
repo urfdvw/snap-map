@@ -2,7 +2,7 @@
   "uuid": "7c1e4b52-3a9d-4f6e-8b21-d5a0c9e37f14",
   "id": "lamp",
   "name": "Lamp",
-  "type": "lamp",
+  "type": "light",
   "values": ["2.5V", "4.5V", "6V"],
   "size": { "w": 2.38, "h": 0.61 },
   "contacts": [{ "x": 0.2, "y": 0.28 }, { "x": 2.2, "y": 0.28 }],

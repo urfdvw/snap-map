@@ -2,7 +2,7 @@
   "uuid": "f816c7d9-a0b3-4ec5-9fe6-5b7c8d9eaf06",
   "id": "ic-socket-micro",
   "name": "Micro IC Socket",
-  "type": "ic",
+  "type": "module",
   "values": [],
   "size": { "w": 2.49, "h": 2.44 },
   "contacts": [

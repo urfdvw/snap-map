@@ -2,7 +2,7 @@
   "uuid": "cce0e4d9-10b4-414a-b624-5a72d245f15c",
   "id": "q2-npn-transistor",
   "name": "Q2 NPN Transistor",
-  "type": "transistor",
+  "type": "semiconductor",
   "values": [],
   "size": { "w": 1.47, "h": 2.42 },
   "contacts": [

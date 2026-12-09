@@ -2,7 +2,7 @@
   "uuid": "d417e17e-9856-4805-9961-facf577a3971",
   "id": "led-blink",
   "name": "LED Blink",
-  "type": "led",
+  "type": "light",
   "values": [],
   "size": { "w": 2.38, "h": 0.61 },
   "contacts": [
