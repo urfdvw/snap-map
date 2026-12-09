@@ -34,15 +34,15 @@ function itemGroup(p, part, extra = '') {
 }
 
 function grid() {
-  let s = `<rect width="${BOARD_W}" height="${BOARD_H}" fill="#fff"/><rect x="${M}" y="${M}" width="${COLS * CELL}" height="${ROWS * CELL}" fill="#eef1f4" stroke="#9aa"/>`
-  for (let c = 0; c < COLS; c++) { const [x] = cellCenter(c, 0); s += `<line x1="${x}" y1="${M}" x2="${x}" y2="${M + ROWS * CELL}" stroke="#d2d8de"/>` }
-  for (let r = 0; r < ROWS; r++) { const [, y] = cellCenter(0, r); s += `<line x1="${M}" y1="${y}" x2="${M + COLS * CELL}" y2="${y}" stroke="#d2d8de"/>` }
-  for (let c = 0; c < COLS; c++) s += `<text x="${M + (c + 0.5) * CELL}" y="${M - 8}" text-anchor="middle" font-size="14" fill="#555">${c + 1}</text>`
+  let s = `<rect width="${BOARD_W}" height="${BOARD_H}" fill="#fff"/><rect x="${M}" y="${M}" width="${COLS * CELL}" height="${ROWS * CELL}" rx="14" fill="#E9EEF6" stroke="#C9D3E3"/>`
+  for (let c = 0; c < COLS; c++) { const [x] = cellCenter(c, 0); s += `<line x1="${x}" y1="${M}" x2="${x}" y2="${M + ROWS * CELL}" stroke="#D6DEEB"/>` }
+  for (let r = 0; r < ROWS; r++) { const [, y] = cellCenter(0, r); s += `<line x1="${M}" y1="${y}" x2="${M + COLS * CELL}" y2="${y}" stroke="#D6DEEB"/>` }
+  for (let c = 0; c < COLS; c++) s += `<text x="${M + (c + 0.5) * CELL}" y="${M - 8}" text-anchor="middle" font-size="14" font-weight="600" fill="#5B6B85">${c + 1}</text>`
   for (let r = 0; r < ROWS; r++) {
-    s += `<text x="${M - 12}" y="${M + (r + 0.5) * CELL + 5}" text-anchor="middle" font-size="14" fill="#555">${String.fromCharCode(65 + r)}</text>`
+    s += `<text x="${M - 12}" y="${M + (r + 0.5) * CELL + 5}" text-anchor="middle" font-size="14" font-weight="600" fill="#5B6B85">${String.fromCharCode(65 + r)}</text>`
     for (let c = 0; c < COLS; c++) {
       const [x, y] = cellCenter(c, r)
-      s += `<circle cx="${x}" cy="${y}" r="5" fill="#9aa3ac"/>`
+      s += `<circle cx="${x}" cy="${y}" r="5" fill="#AAB7CB"/>`
     }
   }
   return s
@@ -79,7 +79,7 @@ export function renderBoard(placed, parts, { selected = null, ghost = null, forE
     return itemGroup(p, parts.get(p.part), sel)
   }).join('')
   const ghostSvg = ghost ? itemGroup({ ...ghost, id: '' }, parts.get(ghost.part), `opacity="${ghost.ok ? 0.5 : 0.25}" style="filter:grayscale(1);pointer-events:none"`) : ''
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${BOARD_W} ${BOARD_H}" width="${BOARD_W}" height="${BOARD_H}" font-family="sans-serif">${grid()}${body}${arcs(placed)}${ghostSvg}</svg>`
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${BOARD_W} ${BOARD_H}" width="${BOARD_W}" height="${BOARD_H}" font-family="Lexend, system-ui, sans-serif">${grid()}${body}${arcs(placed)}${ghostSvg}</svg>`
 }
 
 export { contactCells }

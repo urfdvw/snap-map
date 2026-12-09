@@ -98,8 +98,18 @@ UI 为
 - 多值元件在 UI 中按值拆分为多个独立元件条目(如 1kohm 电阻、100ohm 电阻各为一项)
 - 只有完全相同(同元件、同值)的条目才合并显示数目
 - 搜索按名称和值
-- 分类分段暂不做
+- 按元件 `type` 分类分段显示,跳线单独成一组放在最后。分组顺序:wire、battery、switch、light、resistor、capacitor、inductor、semiconductor、sensor、speaker、motor、meter、module、other、跳线;没有元件的组不显示。组名随语言切换
+- `type` 取值:wire、resistor、capacitor、inductor、light(灯泡、LED)、semiconductor(二极管、三极管、SCR)、switch、battery(含太阳能电池)、motor、speaker、sensor、module(所有 U 编号元件、IC 与 IC 插座,不设 ic 类型)、meter、other
+- 每个条目显示缩略图、名称、值(无值时显示套件内数量,all 套件显示"不限量"),右侧标签显示剩余数量,用完显示"已在板上"并变灰
 - 已放置元件超出目标套件限额时,不允许切换套件,并提示用户
+
+### 界面外观
+- 面向 K-12 教学的风格:主色教室蓝 #2459D6,铅笔黄 #FFC93C 点缀,浅灰蓝底 #F4F7FB;字体 Lexend(Google Fonts,加载失败时回退系统字体);圆角卡片,可点击目标不小于 44px
+- 顶栏:Logo 与 "Snap Map"、工程名输入框(用作下载图片与 JSON 的文件名,导入 JSON 时取文件名;不写入工程 json)、中英文分段切换、打开工程、保存工程、复制图片、下载图片(主按钮)、GitHub 仓库链接
+- 左侧 Parts bin:套件下拉、搜索框、分组列表
+- 右侧:工具栏(撤销、旋转、移到最前、移到最后、放回元件库,右侧显示当前选中元件)、板子卡片、快捷键提示条
+- 板子底色与网格使用浅蓝灰配色(导出图片同此配色);元件 svg 不变
+- 商标声明只放在 README,网页不显示
 
 ### 工程管理
 - 复制图片到剪贴板:使用不可见的临时 DOM 渲染,再用 canvas + ClipboardItem(Safari/Firefox 可能受限)
