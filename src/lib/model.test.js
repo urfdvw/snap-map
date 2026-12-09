@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { readFileSync, readdirSync } from 'node:fs'
 import { setLang } from './i18n.js'
-import { ALL_KIT, buildCatalog, contactCells, limitErrors, serializeProject, validateProject } from './model.js'
+import { ALL_KIT, buildCatalog, byZ, contactCells, limitErrors, reorder, serializeProject, validateProject } from './model.js'
 
 const dir = new URL('../data/parts/', import.meta.url)
 const parts = new Map(readdirSync(dir).map((f) => JSON.parse(readFileSync(new URL(f, dir), 'utf8'))).map((p) => [p.uuid, p]))
@@ -33,6 +33,21 @@ describe('geometry', () => {
     expect(a).toEqual({ col: 3, row: 3 })
     expect(b.col).toBe(3)
     expect(b.row).not.toBe(3)
+  })
+})
+
+describe('stacking', () => {
+  const items = [{ id: 1, z: 0 }, { id: 2, z: 5 }, { id: 3, z: 2 }]
+  it('brings an item to the front and renumbers z', () => {
+    const next = reorder(items, 1, 'front')
+    expect(byZ(next).map((p) => p.id)).toEqual([3, 2, 1])
+    expect(next.map((p) => p.z)).toEqual([2, 1, 0])
+  })
+  it('sends an item to the back', () => {
+    expect(byZ(reorder(items, 2, 'back')).map((p) => p.id)).toEqual([2, 1, 3])
+  })
+  it('ignores unknown ids', () => {
+    expect(reorder(items, 9, 'front')).toBe(items)
   })
 })
 

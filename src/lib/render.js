@@ -1,4 +1,4 @@
-import { COLS, ROWS, JUMPER_COLORS, contactCells } from './model.js'
+import { COLS, ROWS, JUMPER_COLORS, byZ, contactCells } from './model.js'
 
 export const CELL = 60
 export const M = 30
@@ -74,8 +74,7 @@ function arcs(placed) {
 
 // Whole board as a standalone svg string (used for display and for image export).
 export function renderBoard(placed, parts, { selected = null, ghost = null, forExport = false } = {}) {
-  const ordered = [...placed].sort((a, b) => a.z - b.z)
-  const body = ordered.map((p) => {
+  const body = byZ(placed).map((p) => {
     const sel = p.id === selected && !forExport ? 'class="sel"' : ''
     return itemGroup(p, parts.get(p.part), sel)
   }).join('')

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import './App.css'
 import { parts, kits } from './lib/data.js'
-import { ALL_KIT, COLS, ROWS, buildCatalog, contactCells, inBoard, limitErrors, serializeProject, usedCounts, validateProject, JUMPER_COLORS } from './lib/model.js'
+import { ALL_KIT, COLS, ROWS, buildCatalog, byZ, contactCells, inBoard, limitErrors, reorder, serializeProject, usedCounts, validateProject, JUMPER_COLORS } from './lib/model.js'
 import { BOARD_H, BOARD_W, cellAt, renderBoard } from './lib/render.js'
 import { copyPng, download, svgToPng } from './lib/export.js'
 import { LANGS, initialLang, setLang, t } from './lib/i18n.js'
@@ -56,6 +56,10 @@ export default function App() {
     next.row += Math.max(0, -Math.min(...cells.map((c) => c.row))) - Math.max(0, Math.max(...cells.map((c) => c.row)) - (ROWS - 1))
     return inBoard(contactCells(parts.get(p.part), next)) ? next : p
   }))
+  const order = useMemo(() => byZ(placed), [placed])
+  const atFront = !selected || order[order.length - 1]?.id === selected
+  const atBack = !selected || order[0]?.id === selected
+  const restack = (where) => commit(reorder(placed, selected, where))
 
   const pointerCell = (e) => {
     const r = boardRef.current.getBoundingClientRect()
@@ -192,6 +196,8 @@ export default function App() {
         <div className="bar">
           <button onClick={undo} disabled={!history.length}>{t('undo')}</button>
           <button onClick={() => rotateSel(selected)} disabled={!selected}>{t('rotate')}</button>
+          <button onClick={() => restack('front')} disabled={atFront}>{t('toFront')}</button>
+          <button onClick={() => restack('back')} disabled={atBack}>{t('toBack')}</button>
           <button onClick={() => remove(selected)} disabled={!selected}>{t('putBack')}</button>
           <span className="sp" />
           <select aria-label={t('language')} value={lang} onChange={(e) => { localStorage.setItem('lang', e.target.value); setLangState(e.target.value) }}>

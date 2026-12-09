@@ -89,6 +89,20 @@ export function contactCells(part, placed) {
 
 export const inBoard = (cells) => cells.every((c) => c.col >= 0 && c.col < COLS && c.row >= 0 && c.row < ROWS)
 
+// Drawing order, bottom to top; ties keep array order, as in renderBoard.
+export const byZ = (placed) => [...placed].sort((a, b) => a.z - b.z)
+
+// Move one item to the top ('front') or bottom ('back') and renumber every z as 0..n-1.
+export function reorder(placed, id, where) {
+  const ordered = byZ(placed)
+  const item = ordered.find((p) => p.id === id)
+  if (!item) return placed
+  const rest = ordered.filter((p) => p !== item)
+  const next = where === 'front' ? [...rest, item] : [item, ...rest]
+  const z = new Map(next.map((p, i) => [p, i]))
+  return placed.map((p) => (p.z === z.get(p) ? p : { ...p, z: z.get(p) }))
+}
+
 const ROTATIONS = [0, 90, 180, 270]
 
 export function validateProject(data, parts, kits) {
