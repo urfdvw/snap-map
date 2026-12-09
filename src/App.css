@@ -121,12 +121,13 @@ kbd {
   color: #5A4300; font-family: inherit; font-size: 13px; white-space: pre-wrap; cursor: pointer;
 }
 .board-card {
-  flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 20px;
+  flex: 1; min-height: 280px; container-type: size; display: flex; align-items: center; justify-content: center; padding: 20px;
   border-radius: 20px; background: #fff; border: 1px solid #E3E8F0;
   box-shadow: 0 1px 2px rgba(27, 35, 51, 0.04), 0 8px 24px rgba(27, 35, 51, 0.06);
 }
-.board { width: 100%; max-width: 860px; touch-action: none; user-select: none; }
-.board svg { display: block; width: 100%; height: auto; }
+/* Fit the board inside the card both ways, keeping the svg's 660:480 shape. */
+.board { width: min(100cqw, 100cqh * 660 / 480, 960px); aspect-ratio: 660 / 480; flex: none; touch-action: none; user-select: none; }
+.board svg { display: block; width: 100%; height: 100%; }
 .board .sel { filter: drop-shadow(0 0 5px #2F6FEB) drop-shadow(0 0 2px #2F6FEB); }
 .tips {
   display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; padding: 12px 16px; border-radius: 14px;
@@ -141,4 +142,6 @@ kbd {
   .app { height: auto; min-height: 100vh; }
   .body { flex-direction: column; }
   .side { width: auto; border-right: 0; border-bottom: 1px solid #E3E8F0; max-height: 60vh; }
+  .board-card { flex: none; min-height: 0; container-type: inline-size; }
+  .board { width: min(100%, 960px); }
 }
